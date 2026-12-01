@@ -1,0 +1,38 @@
+
+{
+  "site": {
+    "nome": "NerdGeral",
+    "descricao": "Games, nostalgia e diversão. Uma revista digital para quem ama videogames.",
+    "idioma": "pt-BR",
+    "versaoCatalogo": 1
+  },
+  "configuracoes": {
+    "destaquesNaHome": 5,
+    "reviewsNaHome": 5,
+    "noticiasNaHome": 5,
+    "especiaisNaHome": 3,
+    "jogosNaHome": 6,
+    "videosNaHome": 3,
+    "ordenacaoPadrao": "mais-recentes"
+  },
+  "conteudos": {
+    "reviews": [
+      {
+        "id": "doom-2",
+        "titulo": "DOOM II: Hell on Earth",
+        "descricao": "Uma análise de um clássico dos jogos de tiro em primeira pessoa.",
+        "arquivo": "conteudos/reviews/doom-2.json",
+        "imagem": "assets/imagens/doom-2.jpg",
+        "dataPublicacao": "2026-12-01",
+        "destaque": true,
+        "publicado": true,
+        "tags": ["FPS", "Clássicos", "PC"]
+      }
+    ],
+    "noticias": [],
+    "especiais": [],
+    "jogos": [],
+    "videos": [],
+    "galerias": []
+  }
+}
