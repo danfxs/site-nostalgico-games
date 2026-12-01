@@ -1,12 +1,18 @@
 # 🎮 NerdGeral — Insert Coin to Continue!
 
-\<p align="center">
-&#x20; \<strong>🕹️ GAMES • NOSTALGIA • DIVERSÃO 🕹️\</strong>
-\</p>
+<p align="center">
+  <strong>🕹️ GAMES • NOSTALGIA • DIVERSÃO 🕹️</strong>
+</p>
 
-\<p align="center">   \<em>Do tempo dos fliperamas à próxima fase da história dos videogames.\</em> \</p>
+<p align="center">
+  <em>Do tempo dos fliperamas à próxima fase da história dos videogames.</em>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-ff3cac?style=for-the-badge&labelColor=101020](https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-ff3cac?style=for-the-badge\&labelColor=101020)" alt="Status: Em desenvolvimento">   \<img src="[https://img.shields.io/badge/FEITO%20COM-PIXELS%20E%20PAIXÃO-00f5ff?style=for-the-badge&labelColor=101020](https://img.shields.io/badge/FEITO%20COM-PIXELS%20E%20PAIXÃO-00f5ff?style=for-the-badge\&labelColor=101020)" alt="Feito com pixels e paixão">   \<img src="[https://img.shields.io/badge/ERA%20DOURADA-2000--2002-ffe66d?style=for-the-badge&labelColor=101020](https://img.shields.io/badge/ERA%20DOURADA-2000--2002-ffe66d?style=for-the-badge\&labelColor=101020)" alt="Inspirado na era de 2000 a 2002"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-ff3cac?style=for-the-badge&labelColor=101020" alt="Status: Em desenvolvimento">
+  <img src="https://img.shields.io/badge/FEITO%20COM-PIXELS%20E%20PAIXÃO-00f5ff?style=for-the-badge&labelColor=101020" alt="Feito com pixels e paixão">
+  <img src="https://img.shields.io/badge/ERA%20DOURADA-2000--2002-ffe66d?style=for-the-badge&labelColor=101020" alt="Inspirado na era de 2000 a 2002">
+</p>
 
 ---
 
@@ -144,8 +150,8 @@ Não importa se você começou nos fliperamas, no PC, no Mega Drive, no Super Ni
 
 ---
 
-\<p align="center">
-&#x20; \<strong>🎮 NERDGERAL 🎮\</strong>\<br>
-&#x20; \<em>Press Start to Remember.\</em>\<br>\<br>
-&#x20; \<code>© NerdGeral — Games, nostalgia e diversão.\</code>
-\</p>
+<p align="center">
+  <strong>🎮 NERDGERAL 🎮</strong><br>
+  <em>Press Start to Remember.</em><br><br>
+  <code>© NerdGeral — Games, nostalgia e diversão.</code>
+</p>
