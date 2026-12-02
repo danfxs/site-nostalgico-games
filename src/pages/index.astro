@@ -1,0 +1,128 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PixelSmash from "../components/PixelSmash.astro";
+
+const latestReviews = (
+  await getCollection("reviews", ({ data }) => !data.draft)
+)
+  .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
+  .slice(0, 5);
+---
+
+<BaseLayout>
+  <div class="announcement">
+    Bem-vindo ao NerdGeral! Prepare seu controle e aperte start!
+  </div>
+
+  <main id="conteudo-principal" class="columns">
+    <div class="main-column">
+      <section id="inicio" class="panel welcome">
+        <h2 class="panel-title">Bem-vindo ao NerdGeral</h2>
+        <div class="panel-content">
+          <span class="badge">Player 1</span>
+          <h3>Seu portal de games, sem continues!</h3>
+          <p>
+            Um espaço dedicado aos videogames, aos clássicos que marcaram
+            época e às novidades que merecem sua atenção.
+          </p>
+          <div class="pixel-art" aria-label="Arte tipográfica retrô">
+            <span>8-BIT <span class="logo-accent">POWER!</span></span>
+          </div>
+          <p class="muted">
+            Reviews, curiosidades, jogos e muita nostalgia em um só lugar.
+          </p>
+        </div>
+      </section>
+
+      <PixelSmash />
+
+      <section id="analises" class="panel">
+        <h2 class="panel-title">★ Últimas análises</h2>
+        <div class="panel-content">
+          {latestReviews.length === 0 ? (
+            <p class="muted">Ainda não há análises publicadas. Volte em breve!</p>
+          ) : (
+            latestReviews.map((review) => (
+              <article class="content-card">
+                <h3 class="content-card-title">
+                  <a href={`/reviews/${review.id.replace(/\/index$/, "")}/`}>
+                    {review.data.title}
+                  </a>
+                </h3>
+                <p class="content-meta">
+                  Por {review.data.author} •{" "}
+                  {review.data.publishedAt.toLocaleDateString("pt-BR", {
+                    timeZone: "UTC"
+                  })}
+                </p>
+                <p class="review-rating">
+                  NOTA: {review.data.rating.toLocaleString("pt-BR")} / 10
+                </p>
+                <p class="content-summary">{review.data.description}</p>
+                <p class="content-tags">{review.data.tags.join(" · ")}</p>
+              </article>
+            ))
+          )}
+        </div>
+      </section>
+
+      <section id="videos" class="panel">
+        <h2 class="panel-title">▸ Vídeos do NerdGeral</h2>
+        <div class="panel-content">
+          <div class="video-placeholder">
+            <div class="video-symbol" aria-hidden="true">▶</div>
+            <p>
+              Em breve: vídeos, gameplay e conteúdo do canal NerdGeral.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <aside class="sidebar">
+      <section class="panel">
+        <h2 class="panel-title">Menu do jogador</h2>
+        <div class="panel-content">
+          <a class="feature-link" href="#analises">
+            <strong>Reviews</strong>
+            <span>Análises e opiniões sobre videogames</span>
+          </a>
+          <a class="feature-link" href="#jogos">
+            <strong>Arcade</strong>
+            <span>Minijogos para jogar no navegador</span>
+          </a>
+          <a class="feature-link" href="#videos">
+            <strong>Vídeos</strong>
+            <span>Conteúdo do canal NerdGeral</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">Hall da fama</h2>
+        <div class="panel-content">
+          <div class="record-display">
+            <span>Seu recorde no Pixel Smash</span>
+            <strong id="side-record">0</strong>
+            <span>pontos</span>
+          </div>
+          <p class="muted">
+            O recorde é salvo neste navegador.
+          </p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">Continue?</h2>
+        <div class="panel-content">
+          <p>
+            Curte games e nostalgia? Explore o NerdGeral e compartilhe
+            com outros jogadores!
+          </p>
+          <a class="button" href="#inicio">Voltar ao topo ↑</a>
+        </div>
+      </section>
+    </aside>
+  </main>
+</BaseLayout>

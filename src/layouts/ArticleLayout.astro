@@ -1,0 +1,71 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  description: string;
+  author: string;
+  publishedAt: Date;
+  updatedAt?: Date;
+  tags?: string[];
+}
+
+const {
+  title,
+  subtitle,
+  description,
+  author,
+  publishedAt,
+  updatedAt,
+  tags = []
+} = Astro.props;
+
+const formattedDate = publishedAt.toLocaleDateString("pt-BR", {
+  timeZone: "UTC"
+});
+
+const formattedUpdated = updatedAt
+  ? updatedAt.toLocaleDateString("pt-BR", { timeZone: "UTC" })
+  : null;
+---
+
+<BaseLayout title={`${title} — NerdGeral`} description={description}>
+  <main id="conteudo-principal" class="columns">
+    <div class="main-column">
+      <article class="panel">
+        <h2 class="panel-title">★ Análise editorial</h2>
+        <div class="panel-content">
+          <h1>{title}</h1>
+          {subtitle && <p class="muted">{subtitle}</p>}
+          <p class="content-meta">
+            Por {author} • {formattedDate}
+            {formattedUpdated && ` • Atualizado em ${formattedUpdated}`}
+          </p>
+
+          <slot />
+
+          {tags.length > 0 && (
+            <p class="content-tags">{tags.join(" · ")}</p>
+          )}
+        </div>
+      </article>
+    </div>
+
+    <aside class="sidebar">
+      <section class="panel">
+        <h2 class="panel-title">Navegação</h2>
+        <div class="panel-content">
+          <a class="feature-link" href="/reviews/">
+            <strong>Todas as reviews</strong>
+            <span>Voltar para a lista de análises</span>
+          </a>
+          <a class="feature-link" href="/">
+            <strong>Página inicial</strong>
+            <span>Voltar para a home do NerdGeral</span>
+          </a>
+        </div>
+      </section>
+    </aside>
+  </main>
+</BaseLayout>

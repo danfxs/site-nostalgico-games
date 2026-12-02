@@ -1,0 +1,54 @@
+---
+import { getCollection, render } from "astro:content";
+import ArticleLayout from "../../layouts/ArticleLayout.astro";
+
+export async function getStaticPaths() {
+  const reviews = await getCollection("reviews", ({ data }) => !data.draft);
+  return reviews.map((review) => ({
+    params: { slug: review.id.replace(/\/index$/, "") },
+    props: { review }
+  }));
+}
+
+const { review } = Astro.props;
+const { Content } = await render(review);
+const { data } = review;
+---
+
+<ArticleLayout
+  title={data.title}
+  subtitle={data.subtitle}
+  description={data.description}
+  author={data.author}
+  publishedAt={data.publishedAt}
+  updatedAt={data.updatedAt}
+  tags={data.tags}
+>
+  <p class="review-rating">
+    NOTA: {data.rating.toLocaleString("pt-BR")} / 10
+  </p>
+
+  <p class="review-platforms">
+    Plataformas: {data.platforms.join(", ")}
+    {data.releaseYear && ` • Lançamento: ${data.releaseYear}`}
+    {data.developer && ` • Desenvolvedora: ${data.developer}`}
+  </p>
+
+  <div class="review-section">
+    <Content />
+  </div>
+
+  <section class="review-section">
+    <h3>Pontos positivos</h3>
+    <ul class="review-list">
+      {data.positives.map((item) => <li>{item}</li>)}
+    </ul>
+  </section>
+
+  <section class="review-section">
+    <h3>Pontos negativos</h3>
+    <ul class="review-list">
+      {data.negatives.map((item) => <li>{item}</li>)}
+    </ul>
+  </section>
+</ArticleLayout>

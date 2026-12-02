@@ -1,0 +1,30 @@
+---
+import { getCollection, render } from "astro:content";
+import ArticleLayout from "../../layouts/ArticleLayout.astro";
+
+export async function getStaticPaths() {
+  const items = await getCollection("analises", ({ data }) => !data.draft);
+  return items.map((item) => ({
+    params: { slug: item.id.replace(/\/index$/, "") },
+    props: { item }
+  }));
+}
+
+const { item } = Astro.props;
+const { Content } = await render(item);
+const { data } = item;
+---
+
+<ArticleLayout
+  title={data.title}
+  subtitle={data.subtitle}
+  description={data.description}
+  author={data.author}
+  publishedAt={data.publishedAt}
+  updatedAt={data.updatedAt}
+  tags={data.tags}
+>
+  <div class="review-section">
+    <Content />
+  </div>
+</ArticleLayout>

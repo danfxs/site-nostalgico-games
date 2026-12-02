@@ -1,0 +1,56 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+const reviews = (
+  await getCollection("reviews", ({ data }) => !data.draft)
+).sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime());
+---
+
+<BaseLayout
+  title="Reviews — NerdGeral"
+  description="Lista de reviews e análises de videogames publicadas no NerdGeral."
+>
+  <main id="conteudo-principal" class="columns">
+    <div class="main-column">
+      <section class="panel">
+        <h2 class="panel-title">★ Reviews publicadas</h2>
+        <div class="panel-content">
+          {reviews.length === 0 ? (
+            <p class="muted">Ainda não há análises publicadas.</p>
+          ) : (
+            reviews.map((review) => (
+              <article class="content-card">
+                <h3 class="content-card-title">
+                  <a href={`/reviews/${review.id.replace(/\/index$/, "")}/`}>
+                    {review.data.title}
+                  </a>
+                </h3>
+                <p class="content-meta">
+                  Por {review.data.author} •{" "}
+                  {review.data.publishedAt.toLocaleDateString("pt-BR", {
+                    timeZone: "UTC"
+                  })}
+                </p>
+                <p class="review-rating">
+                  NOTA: {review.data.rating.toLocaleString("pt-BR")} / 10
+                </p>
+                <p class="content-summary">{review.data.description}</p>
+                <p class="content-tags">{review.data.tags.join(" · ")}</p>
+              </article>
+            ))
+          )}
+        </div>
+      </section>
+    </div>
+
+    <aside class="sidebar">
+      <section class="panel">
+        <h2 class="panel-title">Voltar</h2>
+        <div class="panel-content">
+          <a class="button" href="/">Voltar para a home</a>
+        </div>
+      </section>
+    </aside>
+  </main>
+</BaseLayout>

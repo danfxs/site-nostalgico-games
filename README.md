@@ -155,3 +155,15 @@ Não importa se você começou nos fliperamas, no PC, no Mega Drive, no Super Ni
   <em>Press Start to Remember.</em><br><br>
   <code>© NerdGeral — Games, nostalgia e diversão.</code>
 </p>
+
+
+## Publicação de conteúdo (Astro Content Collections)
+
+Cada publicação fica em `src/content/<colecao>/<slug>/index.md` com `draft: false` para ser publicada no build:
+
+- **Reviews** (`src/content/reviews/`): exige `title`, `description`, `publishedAt`, `author`, `cover`, `coverAlt`, `platforms`, `genres`, `rating` (0 a 10), `positives`, `negatives`, `tags`.
+- **Análises** (`src/content/analises/`): não exige nota, positivos ou negativos; usa os campos editoriais básicos.
+- **Detonados** (`src/content/detonados/`): exige `game`, `platform`, `difficulty`, `spoilers` (opcional `chapters`).
+- **Vídeos** (`src/content/videos/`): exige `videoPlatform`, `videoId`, `thumbnail`, `duration` e texto editorial próprio.
+
+Modelos em `draft: true` estão disponíveis em cada pasta de coleção.

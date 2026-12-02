@@ -1,0 +1,50 @@
+<section id="jogos" class="panel">
+  <h2 class="panel-title">▶ Pixel Smash — Minijogo</h2>
+  <div class="panel-content">
+    <p>
+      Você tem 15 segundos para clicar no alvo o maior número de vezes
+      possível. Será que consegue bater seu recorde?
+    </p>
+
+    <div class="game-box">
+      <div class="score">
+        <div class="score-item">
+          <span class="score-label">Pontos</span>
+          <span id="score" class="score-value">0</span>
+        </div>
+        <div class="score-item">
+          <span class="score-label">Tempo</span>
+          <span id="time" class="score-value">15</span>
+        </div>
+      </div>
+
+      <div class="game-screen">
+        <button
+          id="target"
+          class="target"
+          type="button"
+          disabled
+          aria-label="Clique no alvo para marcar pontos"
+        >!</button>
+      </div>
+
+      <div class="game-controls">
+        <button id="start" class="button" type="button">
+          Iniciar jogo
+        </button>
+        <button id="share" class="button button-pink" type="button">
+          Compartilhar
+        </button>
+      </div>
+
+      <p id="game-message" class="game-message" aria-live="polite">
+        Aperte iniciar para jogar!
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { initPixelSmash } from "../scripts/pixel-smash";
+  initPixelSmash();
+</script>
