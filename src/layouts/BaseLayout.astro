@@ -7,12 +7,14 @@ import Footer from "../components/Footer.astro";
 interface Props {
   title?: string;
   description?: string;
+  image?: string;
 }
 
 const {
   title = "NerdGeral — Games, nostalgia e diversão",
   description = "NerdGeral: videogames, análises, jogos clássicos, nostalgia e diversão em uma revista digital retrô."
 } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <!DOCTYPE html>
@@ -22,6 +24,12 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#101020" />
     <meta name="description" content={description} />
+    <!-- Open Graph -->
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:type" content="website" />
+    {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
     <title>{title}</title>
   </head>
   <body>
