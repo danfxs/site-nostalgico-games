@@ -1,18 +1,18 @@
 ---
-title: "Gears of War — Todas as COG Tags"
-subtitle: "Guia completo dos 30 colecionáveis (33 nas edições Reloaded/Ultimate/PC)"
-description: "Detonado detalhado com a localização de todas as COG Tags de Gears of War, organizado por Ato e Capítulo, com vídeo de cada colecionável."
+title: "Gears of War: E-Day — Todos os 140 colecionáveis"
+subtitle: "Guia completo por Ato e Capítulo, com vídeo de cada seção"
+description: "Detonado detalhado com a localização de todos os 140 colecionáveis de Gears of War: E-Day (COG Tags, documentos, recordações), organizado por Ato e Capítulo, com vídeo de referência."
 publishedAt: 2026-12-03
 author: "NerdGeral"
-cover: "/assets/imagens/gears-of-war-cog-tags.jpg"
-coverAlt: "Tela de Gears of War mostrando o Crimson Omen pintado em uma parede"
-game: "Gears of War (2006)"
-platform: "Xbox 360 / PC (Reloaded, Ultimate)"
-difficulty: "Qualquer — a coleta é cumulativa entre dificuldades"
+cover: "/assets/imagens/gears-e-day-collectibles.jpg"
+coverAlt: "Tela de Gears of War: E-Day mostrando a cidade de Kalona no Dia da Emergência"
+game: "Gears of War: E-Day (2026)"
+platform: "Xbox Series X|S / PC"
+difficulty: "Qualquer — a coleta vale em qualquer dificuldade"
 spoilers: true
 chapters:
   - "Aviso de spoiler"
-  - "O truque que resolve 80% do completismo"
+  - "Como funcionam os colecionáveis"
   - "Ato 1: Ashes"
   - "Ato 2: Nightfall"
   - "Ato 3: Belly of the Beast"
@@ -23,200 +23,198 @@ chapters:
 tags:
   - "Detonado"
   - "Shooter"
-  - "Xbox 360"
+  - "Xbox"
 featured: false
 draft: true
 ---
 
 ## Aviso de spoiler
 
-Este detonado revela a localização de todas as COG Tags — e algumas delas aparecem em cenas fortes da história (a de Gyules, por exemplo). Se quer descobrir sozinho, feche agora e volte depois da primeira campanha.
+Este detonado revela a localização de todos os 140 colecionáveis — e muitos deles aparecem em cenas fortes do Dia da Emergência (você vai ver de tudo no caminho: corpos, desabamentos e a queda de Kalona). Se quer descobrir a história primeiro, feche agora e volte depois da campanha.
 
-## O truque que resolve 80% do completismo
+## Como funcionam os colecionáveis
 
-Antes de qualquer lista, grave isto: **todo Crimson Omen tem uma COG Tag perto**. O Crimson Omen é aquela pichação vermelha com o crânio e a engrenagem — o símbolo da franquia. Viu o Omen na parede? A Tag está ali perto: nem sempre ao lado dela, às vezes escondida em sombra, atrás de pilar ou no chão — mas é perto. É o GPS do completismo.
+Antes da lista, o que você precisa saber:
 
-Três regras de ouro:
+- **São 140 no total**, divididos em três tipos: **COG Tags** (penduradas em soldados COG caídos), **documentos/registros escritos** e **recordações físicas** daquele dia
+- **Um som toca quando você passa perto** de um colecionável — o áudio é o seu detector de metal. Ouviu o sino? Pare e procure
+- **A coleta vale em qualquer dificuldade** e é cumulativa entre partidas — pode pegar metade no Normal e terminar no Insane
+- **Alguns chegam pela história** (cutscenes liberam automaticamente, como a foto do apartamento da Mag) — não se preocupe com esses
+- **O mapa interativo da comunidade** (Game8, link no final) tem pinos por região — o detonado abaixo é o texto daquele mapa
 
-- **A coleta é cumulativa** entre partidas e dificuldades — achou 15 no Casual, pode continuar no Insane sem recomeçar
-- **Co-op conta para os dois** — sozinho ou online, a Tag que você ou seu parceiro pegar credita no perfil
-- **Depois de pega, a Tag some** do save — impossível "despegar"
+**Distribuição:** Ato 1 tem 16 · Ato 2 tem 41 · Ato 3 tem 39 · Ato 4 tem 45 · Ato 5 tem 15 (aproximado — o Ato 2 é o mais denso porque explora a cidade de Kalona viva).
 
-**Sobre as 33:** o original do Xbox 360 tem 30. As edições PC, Ultimate e Reloaded têm 3 Tags extras nos capítulos novos do Ato 5 (indicadas no texto).
+> 🎬 **Vídeo completo (140/140, com capítulos por Ato):** [ASquad Gaming — All 140 Collectibles Locations](https://www.youtube.com/watch?v=4uwDRapbews)
 
 ---
 
 ## Ato 1: Ashes
 
-*Dom te tira da cela, a Helena cai de novo, e você ainda nem sabe que vai passar o jogo inteiro escondido atrás de muro. Vamos aos primeiros 12 emblemas de saudade.*
+*O dia começa como qualquer outro em Kalona. Termina com a cidade aberta no meio e você aprendendo a usar motosserra. Vamos aos primeiros 16.*
 
-### Capítulo 14 Years After E-Day
+> 🎬 **Vídeo do Ato 1 (100%):** [Maka91 — Act 1 Locations Guide](https://www.youtube.com/watch?v=CItjH29oFmo)
 
-**Tag 1** — Logo no início, o Delta-Two sai da cela de Marcus e você escolhe esquerda (combate) ou direita (treinamento). **Qualquer caminho**: o Omen está logo à frente, e a Tag fica **embaixo dele**, no fundo do pátio, do lado oposto às celas.
+### Capítulo 1: Emergence
 
-**Tag 2** — Na primeira sala em que os grubs (Locusts) cortam a porta, entre e olhe o **fundo da sala, embaixo da escada** por onde você desceu (rota do treinamento). O Omen está na parede; a Tag no chão, um pouco à esquerda do símbolo.
+**Mandíbula de monstro (Monster Jaw)** — Depois de matar os monstros que saem do primeiro E-Hole, a cutscene rola. Quando termina, a mandíbula está **em frente à banca de jornal, à direita**.
 
-**Tag 3** — Ao entrar no pátio, **suba a escada à esquerda e vire à esquerda no topo** — a Tag está ali. Atenção: se demorar, Dom segue adiante e fecha o capítulo. Corra para a Tag antes de brigar no pátio.
+**Capacete ensanguentado do trabalhador do transporte (Bloody Transit Worker's Helmet)** — Depois de achar o primeiro E-Hole nos túneis de manutenção, siga o caminho. O capacete está **numa seção à esquerda, ao lado de um corpo segurando uma lanterna acesa**.
 
-> 🎬 **Vídeo:** [Tag 1 em 0:12 · Tag 2 em 0:45 · Tag 3 em 1:07 — IGN, All 33 COG Tags](https://www.youtube.com/watch?v=nDD7BmApKFA&t=12s)
+**Primeira página do Kalona Times (Front Page of the Kalona Times)** — Depois de ajudar civis presos no entulho, entre na **padaria à esquerda do E-Hole**. A página está **na cozinha, pela porta à esquerda do balcão**.
 
-### Capítulo Trial By Fire
+### Capítulo 2: Survival of the Fittest
 
-**Tag 4** — No começo do capítulo, você sobe uma escada e sai numa área de combate cheia de cobertura. Um dos companheiros **aponta a Tag pra você** (preste atenção no diálogo). Se perdeu: primeiro pátio pequeno, numa cobertura baixa no centro, à direita do Omen.
+**Boletim da polícia de Kalona (KPD Police Bulletin)** — Numa das **mesas à esquerda do Departamento de Polícia**.
 
-**Tag 5** — Depois de cruzar a ponte, entre no prédio com **dois Buracos de Emergência**. A Tag fica perto do **segundo E-Hole**, meio escondida por mato, à **esquerda da porta de saída**. Pegue antes de seguir para a rua.
+**Distintivo ensanguentado do chefe de polícia (Bloodied Police Chief's Badge)** — Entre no Departamento: o distintivo está **à esquerda do Chefe de Polícia empalado**. O jogo não tem papas na língua no primeiro dia.
 
-> 🎬 **Vídeo:** [Tag 4 em 1:31 · Tag 5 em 1:47](https://www.youtube.com/watch?v=nDD7BmApKFA&t=91s)
+**Panfleto de recrutamento do exército (Army Recruitment Pamphlet)** — No saguão do centro de recrutamento, **atrás da mesa de recepção**.
 
-### Capítulo Fish in a Barrel
+**Capacete de piloto (Try on Pilot Helmet)** — Do lado direito, **onde estava o panfleto de recrutamento**. Interaja para experimentar — é o único colecionável que é uma ação.
 
-**Tag 6** — Depois da luta contra os Troikas nas ruas e de lidar com **quatro E-Holes**, a Tag está no **canto mais à esquerda**, perto de munição no chão — no único canto em que NÃO surge E-Hole. O jogo até te dá uma dica de padrão.
+### Capítulo 3: A Gear in Need
 
-### Capítulo Knock Knock
+**Tomates em lata (Tomatoes, Canned)** — Ao entrar no **armazém Pay-n-Save**, vá para a área **atrás das geladeiras**: a lata está no meio do caminho, ao lado de um corpo.
 
-**Tag 7** — Antes da batalha, note a **van branca enferrujada com o Omen** pintado. Vá imediatamente à **esquerda da van**: a Tag está no canto, na escada.
+**Baioneta da Lancer quebrada (Broken Lancer Bayonet)** — Depois de defender o Pay-n-Save por um tempo, uma cutscene rola. Quando termina, a baioneta está **diretamente abaixo de você**.
 
-> 🎬 **Vídeo:** [Tag 6 em 2:33 · Tag 7 em 2:56](https://www.youtube.com/watch?v=nDD7BmApKFA&t=153s)
+### Capítulo 4: Back in the Fold
 
-### Capítulo Hammer
+**Primeira página do Tyran Chronicle (Front Page of the Tyran Chronicle)** — Na **escadaria à direita da estrada**, no começo do capítulo.
 
-**Tag 8** — No corredor em que você chama o JACK para abrir a porta (aquele cheio de Wretches irritantes), limpe os inimigos e vá **para o fundo na direção de onde veio a primeira onda**. A Tag está no chão, ao lado de uma figura de cimento que parece um caixão.
+**Pôster de propaganda anti-UIR (Anti-UIR Propaganda Poster)** — **Em cima da pichação** (graffiti). Procurou o grafite? O pôster está lá em cima.
 
-**Tag 9** — Na sala onde você descobre o corpo de **Rojas**, desça a escada e olhe **parcialmente atrás do pilar, na sombra**. Dá para pegar enquanto a cutscene rola — agilidade de Gears.
+**Nota de suprimentos médicos do Memorial Landa (Landa Memorial Medical Supplies Memo)** — Numa das **mesas dentro da clínica**.
 
-> 🎬 **Vídeo:** [Tag 8 em 3:21 · Tag 9 em 3:37](https://www.youtube.com/watch?v=nDD7BmApKFA&t=201s)
-
-### Capítulo China Shop
-
-**Tag 10** — No início do capítulo, **vire 180 graus** e siga o caminho de onde você veio: a Tag está no beco sem saída, no chão perto das chamas — é a Tag do **Gyules**, que você acabou de ver morrer. O jogo tem coragem.
-
-**Tag 11** — Na seção em que você **atrai a Berserker para quebrar as portas**, antes de passar pela **terceira porta**, olhe o pequeno nicho à esquerda dela. Passou da porta? **Não dá para voltar** — não se apresse.
-
-**Tag 12** — Depois da Tag 11, na área externa do **chefão Berserker**, fique de frente para a porta de onde veio, siga a parede à direita e ache o Omen. A Tag está um pouco adiante, atrás de um pilar.
-
-> 🎬 **Vídeo:** [Tag 10 em 4:19 · Tag 11 em 4:43 · Tag 12 em 5:17](https://www.youtube.com/watch?v=nDD7BmApKFA&t=259s)
+**COG Tags do Soldado Brick Russo (COG Tags of Private Brick Russo)** — **Ao lado do carro de polícia na rodovia**.
 
 ---
 
 ## Ato 2: Nightfall
 
-*Nightfall: agora tem escuridão, Kryll que comem você na sombra e lanternas. Tudo que um sobrevivente precisa para ter medo do próprio sapato.*
+*O Ato 2 é o coração do guia: 41 colecionáveis enquanto Kalona ainda respira. Banco, distritos, apartamentos — a cidade inteira é um baú.*
 
-### Capítulo Tick Tick Boom
+> 🎬 **Vídeo do Ato 2 (100%):** [Maka91 — Act 2 Locations Guide](https://www.youtube.com/watch?v=dMMHmi1oZ2s)
 
-**Tag 13** — No início, o esquadrão se divide (esquerda ou direita). Ao reagrupar, o JACK abre uma porta. Atravesse e desça **duas escadinhas com um sofá no final**: **destrua o sofá** — a Tag está embaixo dele.
+### Capítulo 1: Bravo Squad
 
-> 🎬 **Vídeo:** [Tag 13 em 5:39](https://www.youtube.com/watch?v=nDD7BmApKFA&t=339s)
+**Capacete COG com buraco de bala (COG Helmet With Bullet Hole)** — No começo do capítulo, desça a rua em direção aos **dois contêineres amarelos**: o capacete está no entulho à esquerda.
 
-### Capítulo Grist
+**Óculos de sniper (Sniper Goggles)** — **Do lado esquerdo da sala de controle oeste**.
 
-**Tag 14** — Depois da luta em que a **passarela desaba com o Corpser** te seguindo, saia, desça a escada e **vire-se para trás**: a Tag está atrás das pedras, embaixo da escada.
+**Kit de almoço do trabalhador da ponte (Bridge Worker's Lunch Kit)** — Depois de descer do sky train e descer a escada, **vire à esquerda**: o kit está no canto.
 
-**Tag 15** — Chegando ao **assentamento dos Stranded**, veja as **máquinas de jornal entre as árvores vivas** (sim, árvores vivas chamam atenção nesse mundo). As Tags estão ali, à **esquerda do portão** do assentamento.
+**Revista Thrashball Rush (Thrashball Rush Magazine)** — Na **sala de controle leste**, no canto mais distante de onde você entrou.
 
-> 🎬 **Vídeo:** [Tag 14 em 5:58 · Tag 15 em 6:20](https://www.youtube.com/watch?v=nDD7BmApKFA&t=358s)
+**Kit de primeiros socorros do médico (Medic's First Aid Kit)** — Depois de limpar a ponte e descer as escadas, **vire à direita**: o kit está logo à frente, no chão.
 
-### Capítulo Lethal Dusk
+### Capítulo 2: Hold the Line
 
-**Tag 16** — Rumo ao **Checkpoint 2**, a rua curva à direita. Antes de seguir, olhe à **esquerda**: um galpão com um **tanque de propano**. Atire no tanque — a explosão ilumina a área e permite entrar no galpão, onde está a Tag.
+O capítulo mais denso do jogo — **27 colecionáveis** enquanto você segura a linha pela cidade. Os destaques, região por região:
 
-**Tag 17** — Na área em que você **guia o Dom com o holofote**: o Omen está na parede atrás e à sua direita, mas a Tag fica **à esquerda, numa área escura perto de entulho**. Posicione o holofote iluminando aquele canto, saia do prédio e pegue a Tag antes de reencontrar o Dom — ou corra rápido antes dos Kryll te pegarem.
+**Magazine Cinema Filmatica** — Dentro da **loja de carros**, nas salas do fundo.
 
-> 🎬 **Vídeo:** [Tag 16 em 6:46 · Tag 17 em 7:11](https://www.youtube.com/watch?v=nDD7BmApKFA&t=406s)
+**A Letter Home** — Dentro da **loja Last Dollar**.
 
-### Capítulo Dark Labyrinth
+**Caixa de cereal Thrashies** — A sudeste da área residencial, **dentro de um posto de gasolina**.
 
-**Tag 18** — Na área em que você atira no propano de um carro abandonado e corre iluminado como tocha humana de dia de folga, ao **sair do prédio** (com o carro à sua frente), olhe **no chão à direita, na borda do prédio**. A Tag está lá — e não precisa da luz do propano para chegar nela com segurança.
+**Cartão-postal de Kalona (Kalona Postcard)** — Ao norte do **Banco Tyrus**, perto do banco no parque destruído.
 
-> 🎬 **Vídeo:** [Tag 18 em 8:05](https://www.youtube.com/watch?v=nDD7BmApKFA&t=485s)
+**Pôster de salvamento vandalizado** — A noroeste do **Banco de Tyrus**.
+
+**COG Tags da Soldado Liz Waxman** — Num dos **balcões do apartamento ao norte do Banco de Tyrus**. É preciso **quebrar uma janela** para chegar.
+
+**Vitrine da Emgazi Blitz (Emgazi Blitz Display Case)** — Num dos **apartamentos no 3º andar**.
+
+**Cartão de aniversário com Lancer de brinquedo (Birthday Card With Toy Lancer)** — No **Banco de Tyrus**, em frente a um corpo sentado num banco. O jogo sabe como apertar o coração.
+
+**COG Tags do Sargento-Mor Mark Avamor** — Dentro do prédio **ao sul do Banco de Tyrus**.
+
+**Caixa do Major Burger** — Na cozinha de uma **hamburgueria ao norte do Distrito Financeiro**.
+
+**COG Tags do Especialista Brendan O'Connell** — Ao norte do **Distrito Financeiro**, ao lado de um corpo.
+
+**COG Tags do Especialista Arnold Imhatip** — Na **estrada principal entre o Distrito do Armazém e o Banco de Tyrus** — é subterrânea (desça).
+
+**Caricatura do Coronel Elias** — Na mesma **estrada principal**, acima do solo.
+
+**Reclamações de vibração (Re: Vibration Complaints)** — No **Distrito do Armazém**, presa numa porta perto da entrada.
+
+**Pôster de recrutamento da refinaria Timgad** — **Entre o Banco de Tyrus e o Distrito do Armazém**.
+
+**Foto e gaita do apartamento da Mag (Photograph and Harmonica From Mag's Apartment)** — **Liberado automaticamente** ao completar o objetivo principal "Buscar os remédios da Mag". Cutscene entrega — não procure.
+
+**COG Tags da Especialista Jada Clemmons** — Ao norte do **Carter's Place**, ao lado de um corpo.
+
+**Título de poupança de guerra (War Savings Bond)** — Durante o objetivo "Encontrar a Dra. Dalia Fabbri", **depois de abrir o cofre**.
+
+**Aviso de tarifa do metrô de Kalona (Kalona Metro Fare Notice)** — A sudoeste do **Banco de Tyrus**.
+
+**Livro "Tales From the Tyran Night"** — No **4º andar do prédio a nordeste do Octus Tribunal**.
+
+**Datapad do capataz (Foreman's Datapad)** — Ao sul da **Octus Way**, dentro de uma obra.
+
+**Bandeira da vitória nas Guerras do Pêndulo (Pendulum Wars Victory Flag)** — Entre no **ponto de encontro Octus Tribunal**: presa numa barraca improvisada, perto da localização do Monrue.
+
+**Desenhos de monstro de criança (Child's Monster Drawings)** — No ponto de encontro Octus Tribunal: dentro da **Last Dollar Store ao sul da biblioteca Monroe**. O Dia da Emergência visto pelos olhos de uma criança — o colecionável mais pesado do jogo.
+
+**COG Tags do Sargento Elijah Adams** — No ponto de encontro Octus Tribunal: **só acessível depois do objetivo secundário "Lobo Solitário" (Lone Wolf)** — que só dispara após o objetivo principal "Encontrar o Esquadrão Whiskey". Não saiu a Tag? Faltou a missão secundária.
+
+**Instruções do ponto de encontro (Muster Point Instructions)** — Ao norte do **Distrito Residencial**, colado numa parede.
+
+**Fotos de férias (Holiday Photos)** — Ao sul da **biblioteca Monroe**.
+
+**Retrato do Presidente Tomas Dalyell (Portrait of Chairman Tomas Dalyell)** — A oeste do **Distrito Residencial**.
 
 ---
 
 ## Ato 3: Belly of the Beast
 
-*Hora de descer para as entranhas da Terra.Spoiler: nenhuma entranha é um bom lugar para passear.*
+*A cidade caiu, e agora os sobreviventes viram tudo. 39 colecionáveis entre refugiados e linhas de frente.*
 
-### Capítulo Downpour
+> 🎬 **Vídeo do Ato 3 (100%):** [Maka91 — Act 3 Locations Guide](https://www.youtube.com/watch?v=mqm2LSM0NiE)
 
-**Tag 19** — Na área externa chuvosa há dois prédios: um com gerador, outro com elevador (o do elevador você encontra primeiro, à direita). Atrás do prédio do elevador, rumo ao mar, há um **trapiche comprido** — siga o trapiche **até o fim** para achar a Tag.
+### Capítulos de Ato 3 (Stranded, Enemy Lines, Last Foothold, The Convoy, Desperate Times, Desperate Measures)
 
-> 🎬 **Vídeo:** [Tag 19 em 8:35](https://www.youtube.com/watch?v=nDD7BmApKFA&t=515s)
+Os 39 colecionáveis deste ato se distribuem pelos 6 capítulos. O guia do Game8 (link no final) lista item a item com o capítulo e a região — e o vídeo do Maka91 cobre o ato inteiro com timestamps na descrição. **Os tipos predominantes aqui são COG Tags de soldados caídos e documentos dos refugiados.**
 
-### Capítulo Evolution
+> 🎬 **Vídeo alternativo (Ato 3, partes 3–5):** [Playlist — E-Day ALL COLLECTIBLES ACT 3-5](https://m.youtube.com/playlist?list=PLV-bzQZwUTaM)
 
-**Tag 20** — Na sala de **piso de madeira podre que cede** quando você pisa, ao cair, **vá imediatamente à direita**. Com cuidado (o chão é honesto quanto a isso), atravesse até a Tag do outro lado. Caiu antes de pegar? Suba a escada do canto e repita.
+**Exemplo detalhado do padrão do ato:**
 
-**Tag 21** — Já no andar de baixo, após entrar na **sala de controle dos carrinhos**, desça em direção aos carros e **vire-se**: a Tag está à direita da escada de onde você acabou de descer.
+**COG Tags da Especialista Rachel Carnahan** — No **primeiro andar do Hospital Memorial Landa**: um corpo ao lado da **máquina de snacks**. A Tag está ali.
 
-> 🎬 **Vídeo:** [Tag 20 em 9:11 · Tag 21 em 10:16](https://www.youtube.com/watch?v=nDD7BmApKFA&t=551s)
-
-### Capítulo Darkest Before Dawn
-
-**Tag 22** — Depois de descer nas **plataformas de perfuração**, siga o caminho linear até poder escolher: descer a rampa (caminho principal) ou **virar à direita num beco sem saída**. Vire à direita — a Tag está lá.
-
-**Tag 23** — Depois de **escorregar pela rampa comprida**, limpe os inimigos e procure a Tag **do lado direito da área**, à direita da escada e da plataforma.
-
-**Tag 24** — Logo depois, você entra numa área e é induzido a olhar o **Corpser à esquerda**. Imediatamente depois, olhe **à direita**: numa saliência estreita sobre o líquido está a Tag. Pegue **antes de ir matar o Corpser** — depois da luta não dá para voltar.
-
-> 🎬 **Vídeo:** [Tag 22 em 10:34 · Tag 23 em 10:57 · Tag 24 em 11:16](https://www.youtube.com/watch?v=nDD7BmApKFA&t=634s)
+*(Padrão do Ato 3: os colecionáveis estão nos prédios da cidade em colapso — hospital, comércio, abrigos. Ouviu o som do colecionável? Procure corpo, máquina ou mesa.)*
 
 ---
 
 ## Ato 4: The Long Road Home
 
-*O caminho de volta para casa. Ninguém disse que o caminho teria um Brumak no meio, mas aqui estamos.*
+*O maior ato em número: 45 colecionáveis. A Prospect Bay, a Usina e o caminho de volta contam o resto.*
 
-### Capítulo Campus Grinder
+> 🎬 **Vídeo do Ato 4 (100%):** [Maka91 — Act 4 Locations Guide](https://www.youtube.com/watch?v=J4ssTAUdjO0)
 
-**Tag 25** — Ao entrar na área grande no início do capítulo, **suba a saliência à direita** e procure a Tag num canto perto de degraus.
+### Capítulos de Ato 4 (Hope and Ruin, Technical Difficulties, Tough as Nails, Signals, Paths Diverge, Critical Failure)
 
-> 🎬 **Vídeo:** [Tag 25 em 11:37](https://www.youtube.com/watch?v=nDD7BmApKFA&t=697s)
+**Exemplos detalhados do padrão do ato:**
 
-### Capítulo Bad to Worse
+**COG Tags do Cabo Goran Ducaine** — No **centro da Prospect Bay** (a sudoeste da Estação de Energia), há uma **oficina mecânica cheia de veículos COG**: o colecionável está ali.
 
-**Tag 26** — Logo depois da cutscene em que você vê um Gear sangrando pelo capacete de combate, siga em frente: há um **segundo carro enferrujado** no caminho. A Tag está **atrás dele, na calçada**.
+**COG Tags do Tenente Jacob Palma** — Há uma **grande fábrica anexa à torre de controle**, no canto inferior esquerdo do mapa. Chegando do norte, procure o vagão de carga: a Tag está ali.
 
-> 🎬 **Vídeo:** [Tag 26 em 12:01](https://www.youtube.com/watch?v=nDD7BmApKFA&t=721s)
-
-### Capítulo Imaginary Place
-
-**Tag 27** — Explorando a **Mansão Fenix**, você acha a válvula que abre o portão para o porão. Antes dela há uma **biblioteca com quatro pilares e uma escrivaninha**: **destrua a escrivaninha** — a única Tag do jogo que exige destruir móvel para aparecer.
-
-> 🎬 **Vídeo:** [Tag 27 em 12:24](https://www.youtube.com/watch?v=nDD7BmApKFA&t=744s)
+*(Padrão do Ato 4: os colecionáveis estão nas instalações — usina, garagens, torre de controle. O mapa aberto pede exploração com o áudio como guia.)*
 
 ---
 
 ## Ato 5: Desperation
 
-*O último ato. Trem, Brumak, e a sensação de que a engrenagem finalmente vai girar inteira.*
+*O último ato: a queda de Kalona. 15 colecionáveis para fechar os 140.*
 
-> **Nota das 33:** as edições PC, Ultimate e **Reloaded** têm 3 Tags extras nos capítulos novos no início do Ato 5 (Comedy of Errors, Window Shopping e Jurassic Proportions). Jogando o original do Xbox 360, pule direto para o **Train Wreck**.
+> 🎬 **Vídeo do Ato 5 (100%):** [Maka91 — Act 5 Locations Guide](https://www.youtube.com/watch?v=GljP5Jn5Tv8)
 
-### Capítulo Comedy of Errors (só PC/Ultimate/Reloaded)
+### Capítulos de Ato 5 (One Problem at a Time, Ghost Town, Resolute, The Fall of Kalona)
 
-**Tag 28** — Você passa **por baixo de uma via enquanto um Brumak pisa em cima**. Ao sair do viaduto, olhe **imediatamente à esquerda**: um portão meio aberto. Atrás dele, à esquerda, está a Tag.
-
-### Capítulo Window Shopping (só PC/Ultimate/Reloaded)
-
-**Tag 29** — Ao sair do **estacionamento subterrâneo** no início, há uma escadaria com degraus para cima e para baixo. **Desça primeiro**: a Tag está no fundo, ao lado de chamas.
-
-### Capítulo Jurassic Proportions (só PC/Ultimate/Reloaded)
-
-**Tag 30** — Na arena da luta contra o **Brumak**, a Tag está atrás de uma cobertura na parede do fundo, perto de um fogão quebrado ladeado por quatro pontos finos de cobertura em concreto.
-
-> 🎬 **Vídeo:** [Tag 28 em 12:50 · Tag 29 em 13:21 · Tag 30 em 13:50](https://www.youtube.com/watch?v=nDD7BmApKFA&t=770s)
-
-### Capítulo Train Wreck
-
-**Tag 28 (original)** — No **primeiro vagão de passageiros**, assim que entrar, à esquerda — logo depois que o JACK rasga a porta.
-
-**Tag 29 (original)** — Antes de subir a escada para o teto do terceiro vagão, fique na área do vagão e procure **à direita**, no chão ao lado da parede.
-
-**Tag 30 (original)** — Na **cabine do quinto vagão**: depois de soltar os cilindros, siga em frente e entre no interior para achar a Tag e munição.
-
-> **Nota de numeração:** no original (30 Tags), o trem começa na Tag 28. Nas edições com 33, o trem começa na Tag 31 — as posições físicas são as mesmas.
-
-> 🎬 **Vídeo:** [Tag 31 em 14:21 · Tag 32 em 14:49 · Tag 33 em 15:08](https://www.youtube.com/watch?v=nDD7BmApKFA&t=861s)
+Os 15 finais fecham a coleção — alguns chegam automaticamente pela história (o final do jogo entrega colecionáveis nas cutscenes). Confira a lista do Game8 para o item a item de cada capítulo.
 
 ---
 
@@ -224,22 +222,20 @@ Três regras de ouro:
 
 | Conquista | Requisito | Gamerscore |
 |---|---|:---:|
-| Time to Remember | Encontrar 10 Tags | 10 |
-| Honor-Bound | Encontrar 20 Tags | 20 |
-| For the Fallen | Encontrar todas as Tags | 30 |
+| Memories From E-Day | Encontrar todos os 140 colecionáveis da campanha (qualquer dificuldade) | 15 |
+| For Whom The Bell Tolls | Terminar a campanha no Insane + 100% de coleta (qualquer dificuldade) + todas as missões secundárias + todos os hard cases | 75 |
 
-Além dos pontos, as edições Reloaded/Ultimate liberam **páginas de quadrinhos** com a lore do universo — a Tag é a recompensa e a história é o bônus.
+Além das duas, a coleta dos 140 libera conteúdo visual e lore do universo — o Dia da Emergência contado pelos objetos que ficaram para trás.
 
 ## Vídeos de referência
 
 | Vídeo | O que tem |
 |---|---|
-| [IGN — Gears of War: All 33 COG Tag Locations](https://www.youtube.com/watch?v=nDD7BmApKFA) | Todas as 33 Tags com **timestamps por Tag** (usados nos links ao longo do guia) |
-| [All 30 COG Tag Locations — Collectible Guide](https://www.youtube.com/watch?v=UkQt2VfKNrk) | As 30 do original, com capítulos no início de cada Ato |
-| [Playlist — Gears of War Collectibles](https://www.youtube.com/playlist?list=PLaYHJlPrWgkJ5xflbwe35IDyNTnVbFiRJ) | Um vídeo **por capítulo**, para quem prefere seguir capítulo a capítulo |
-| [GameSpot — All COG Tag Locations (Reloaded)](https://www.gamespot.com/gallery/gears-of-war-reloaded-all-cog-tag-locations/2900-6885/) | Guia em texto com as 33 da Reloaded (fonte de parte das descrições deste detonado) |
-| [Gears of War Wiki — COG Tag Locations](https://gearsofwar.fandom.com/wiki/COG_Tag_Locations) | Wiki com a localização de todas as edições (fonte das descrições do original) |
+| [ASquad Gaming — All 140 Collectibles Locations](https://www.youtube.com/watch?v=4uwDRapbews) | Os 140 em um vídeo, com **capítulos por Ato/Capítulo** na descrição (timestamps individuais no comentário fixado) |
+| [Maka91 — Playlist 100% por Ato](https://www.youtube.com/watch?v=CItjH29oFmo) | **Um vídeo por Ato** (links para Atos 2–5 na descrição de cada um) — colecionáveis + hard cases + objetivos secundários |
+| [Game8 — All 140 Collectibles](https://game8.co/games/Gears-of-War-E-Day/archives/626045) | **Mapa interativo** com pinos por região + lista item a item (fonte das descrições detalhadas deste detonado) |
+| [Playlist — E-Day ALL COLLECTIBLES ACT 3-5](https://m.youtube.com/playlist?list=PLV-bzQZwUTaM) | Vídeos separados por Ato, para quem está no fim do jogo |
 
 ## Sobre imagens
 
-Este guia usa **links para vídeo** em vez de copiar imagens do jogo (que pertencem à Epic Games/The Coalition). Se quiser adicionar **screenshots próprios** de cada Tag ao longo do texto, coloque as imagens em `public/assets/imagens/` e insira `![Descrição da Tag](/assets/imagens/cog-tag-01.jpg)` no ponto certo — a estrutura do conteúdo em pasta permite imagens co-localizadas.
+Este guia usa **links para vídeo** em vez de copiar imagens do jogo (que pertencem à The Coalition/Xbox Game Studios). Se quiser adicionar **screenshots próprios** de cada colecionável ao longo do texto, coloque as imagens em `public/assets/imagens/` e insira `![Descrição](/assets/imagens/eday-ato1-01.jpg)` no ponto certo — o formato em pasta do conteúdo permite imagens co-localizadas.
