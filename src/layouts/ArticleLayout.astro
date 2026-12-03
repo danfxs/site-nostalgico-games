@@ -31,7 +31,15 @@ const schema = JSON.stringify({
   "headline": title,
   "datePublished": publishedAt.toISOString(),
   "author": { "@type": "Person", "name": author },
-  "itemReviewed": { "@type": "VideoGame", "name": title },
+  "itemReviewed": { "@type": "VideoGame", "name": gameName },
+  ...(typeof rating === "number" && {
+    reviewRating: {
+      "@type": "Rating",
+      "ratingValue": rating,
+      "bestRating": 10,
+      "worstRating": 0
+    }
+  })
 });
 
 const formattedDate = publishedAt.toLocaleDateString("pt-BR", {
