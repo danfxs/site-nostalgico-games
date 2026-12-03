@@ -1,0 +1,94 @@
+---
+interface Scores {
+  graficos: number;
+  som: number;
+  jogabilidade: number;
+  diversao: number;
+  desafio?: number;
+  replay?: number;
+}
+
+interface Props {
+  rating: number;
+  scores?: Scores;
+  positives?: string[];
+  negatives?: string[];
+}
+
+const { rating, scores, positives = [], negatives = [] } = Astro.props;
+
+const criteriaList = scores
+  ? [
+      { label: "Gráficos", value: scores.graficos },
+      { label: "Som", value: scores.som },
+      { label: "Jogabilidade", value: scores.jogabilidade },
+      { label: "Diversão", value: scores.diversao },
+      ...(scores.desafio !== undefined ? [{ label: "Desafio", value: scores.desafio }] : []),
+      ...(scores.replay !== undefined ? [{ label: "Fator Replay", value: scores.replay }] : []),
+    ]
+  : [];
+
+function getVerdict(score: number): string {
+  if (score >= 9.5) return "OBRA-PRIMA";
+  if (score >= 8.5) return "OBRIGATÓRIO";
+  if (score >= 7.5) return "MUITO BOM";
+  if (score >= 6.0) return "VALE A JOGADA";
+  if (score >= 4.0) return "MEDIANO";
+  return "PASSE LONGE";
+}
+
+const formatScore = (n: number) => n.toFixed(1).replace(".", ",");
+---
+
+<section class="retro-scorebox" aria-label="Ficha de avaliação">
+  <header class="retro-scorebox__header">
+    <span>★ VEREDITO NERDGERAL</span>
+    <span class="retro-scorebox__verdict">{getVerdict(rating)}</span>
+  </header>
+
+  <div class="retro-scorebox__body">
+    {criteriaList.length > 0 && (
+      <div class="retro-scorebox__criteria">
+        {criteriaList.map((item) => (
+          <div class="criterion-row">
+            <span class="criterion-label">{item.label}</span>
+            <div class="criterion-bar" aria-hidden="true">
+              <div
+                class="criterion-bar__fill"
+                style={`width: ${Math.min(100, Math.max(0, item.value * 10))}%`}
+              />
+            </div>
+            <span class="criterion-value">{formatScore(item.value)}</span>
+          </div>
+        ))}
+      </div>
+    )}
+
+    <div class="retro-scorebox__total">
+      <span class="total-label">NOTA FINAL</span>
+      <strong class="total-number">{formatScore(rating)}</strong>
+      <span class="total-max">DE 10,0</span>
+    </div>
+  </div>
+
+  {(positives.length > 0 || negatives.length > 0) && (
+    <div class="retro-scorebox__proscons">
+      {positives.length > 0 && (
+        <div class="pros-col">
+          <h4>[+] MANDA BEM</h4>
+          <ul>
+            {positives.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      )}
+      {negatives.length > 0 && (
+        <div class="cons-col">
+          <h4>[-] PISA NA BOLA</h4>
+          <ul>
+            {negatives.map((item) => <li>{item}</li>)}
+          </ul>
+        </div>
+      )}
+    </div>
+  )}
+</section>

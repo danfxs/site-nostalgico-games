@@ -28,7 +28,7 @@ tags:
   - "FPS"
   - "Retrô"
 featured: true
-draft: false
+draft: true
 ---
 
 Uma continuação que amplia a fórmula do DOOM original e mantém a ação rápida que marcou época.

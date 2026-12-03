@@ -25,7 +25,7 @@ tags:
   - "Shooter"
   - "Xbox"
 featured: false
-draft: true
+draft: false
 ---
 
 ## Aviso de spoiler
@@ -208,13 +208,45 @@ Os 39 colecionáveis deste ato se distribuem pelos 6 capítulos. O guia do Game8
 
 ## Ato 5: Desperation
 
-*O último ato: a queda de Kalona. 15 colecionáveis para fechar os 140.*
+*O último ato: a queda de Kalona. São 12 colecionáveis finais para fechar os 140/140 da campanha — os dois últimos chegam automaticamente ao derrotar o chefe final e concluir a história.*
 
 > 🎬 **Vídeo do Ato 5 (100%):** [Maka91 — Act 5 Locations Guide](https://www.youtube.com/watch?v=GljP5Jn5Tv8)
 
-### Capítulos de Ato 5 (One Problem at a Time, Ghost Town, Resolute, The Fall of Kalona)
+### Capítulo 1: One Problem at a Time
 
-Os 15 finais fecham a coleção — alguns chegam automaticamente pela história (o final do jogo entrega colecionáveis nas cutscenes). Confira a lista do Game8 para o item a item de cada capítulo.
+**COG Tags do Soldado Lorin Galvin (COG Tags of Private Lorin Galvin)** — Depois de sequestrar o trem dos Locust e parar no pátio de manobras, **não entre pelo buraco na parede** ainda. Vire à esquerda e procure atrás da pilha de paletes (ao lado de um soldado empalado na parede de tijolos) para pegar as Tags.
+
+### Capítulo 2: Ghost Town
+
+**COG Tags do Especialista Wallace Teale (COG Tags of Specialist Wallace Teale)** — Enquanto avança pelos trilhos procurando uma passagem para cima, olhe para o vagão de trem à direita: o corpo e as Tags de Wallace estão encostados ao lado do contêiner inclinado.
+
+**Medicação de Teste Clínico (Clinical Test Trial Medication)** — Ao entrar no hospital, suba pela escadaria nos fundos até o segundo andar. No topo da escada, dê meia-volta e pegue o frasco em cima do carrinho médico ao lado de um corpo.
+
+**COG Tags do Sargento-Mestre Joseph Kopec (COG Tags of Master Sergeant Joseph Kopec)** — Após subir pelo poço do elevador no prédio de apartamentos e eliminar a primeira onda de Wretches e Tickers, siga pelo corredor e passe pelo buraco queimado na parede até a última sala à direita: o sargento está caído numa cadeira com as Tags ao lado.
+
+### Capítulo 3: Storm Clouds
+
+*Capítulo de transição — não há colecionáveis padrão nesta seção.*
+
+### Capítulo 4: Resolute
+
+**COG Tags da Tenente Enola Tabaaha (COG Tags of Lieutenant Enola Tabaaha)** — Logo no início do capítulo, desça as escadas para entrar na estrutura e, antes de falar com Michaelson, siga para o lado oposto do corredor: as Tags estão no fim da passagem, encostadas na parede à direita.
+
+**Diário do Capitão, CNV Resolute (Captain's Log, CNV Resolute)** — Na sala de comando onde você encontra Michaelson (após ajudar Tai a limpar as docas), verifique as **estantes metálicas à esquerda** da sala.
+
+**Planos de Descomissionamento do CNV Resolute (CNV Resolute Decommissioning Plans)** — No caminho para ajudar Zee a inundar a doca seca, após um grande combate, você entra numa sala de oficina (onde Marcus pede para Dom manter o foco). Passe por baixo do gerador e pegue os planos sobre a bancada à esquerda.
+
+**COG Tags do Tenente Arthur Palarmo (COG Tags of Lieutenant Arthur Palarmo)** — Depois que a corrente arrebenta, saia pela porta e suba a escada de mão. No topo, vire à esquerda duas vezes: Palarmo está esmagado sob a porta metálica corrediça com as Tags ao lado.
+
+**Esboço do Horizonte de Kalona (Sketch of Kalona Skyline)** — Subindo em direção ao topo do guindaste, logo após subir a segunda escada de mão (antes de acionar o elevador do objetivo), olhe para a direita: o esboço está sobre uma caixa/bancada militar.
+
+### Capítulo 5: The Fall of Kalona
+
+**COG Tags do Sargento Alton Hau (COG Tags of Sergeant Alton Hau)** — Logo no começo do capítulo, ao chegar à ponte com os corpos pendurados na estrutura, siga pela pista da esquerda: as Tags estão no chão, atrás de um carro incendiado.
+
+**COG Tags do Sargento Bryce Valen (COG Tags of Sergeant Bryce Valen)** — **Liberado automaticamente** pela história ao derrotar o chefe final (*Vraahk the Impaler*) e vingar o Esquadrão Charlie.
+
+**COG Tags e Foto de Carlos Santiago (Carlos Santiago's COG Tags and Photo)** — **Liberado automaticamente** ao concluir a missão e zerar a campanha (após os créditos finais).
 
 ---
 
@@ -235,7 +267,3 @@ Além das duas, a coleta dos 140 libera conteúdo visual e lore do universo — 
 | [Maka91 — Playlist 100% por Ato](https://www.youtube.com/watch?v=CItjH29oFmo) | **Um vídeo por Ato** (links para Atos 2–5 na descrição de cada um) — colecionáveis + hard cases + objetivos secundários |
 | [Game8 — All 140 Collectibles](https://game8.co/games/Gears-of-War-E-Day/archives/626045) | **Mapa interativo** com pinos por região + lista item a item (fonte das descrições detalhadas deste detonado) |
 | [Playlist — E-Day ALL COLLECTIBLES ACT 3-5](https://m.youtube.com/playlist?list=PLV-bzQZwUTaM) | Vídeos separados por Ato, para quem está no fim do jogo |
-
-## Sobre imagens
-
-Este guia usa **links para vídeo** em vez de copiar imagens do jogo (que pertencem à The Coalition/Xbox Game Studios). Se quiser adicionar **screenshots próprios** de cada colecionável ao longo do texto, coloque as imagens em `public/assets/imagens/` e insira `![Descrição](/assets/imagens/eday-ato1-01.jpg)` no ponto certo — o formato em pasta do conteúdo permite imagens co-localizadas.

@@ -1,7 +1,28 @@
+---
+const pathname = Astro.url.pathname;
+const isHome = pathname === "/";
+
+const navItems = [
+  { label: "Início", href: isHome ? "#inicio" : "/", match: "/" },
+  { label: "Análises", href: isHome ? "#analises" : "/analises/", match: "/analises" },
+  { label: "Reviews", href: isHome ? "#reviews" : "/reviews/", match: "/reviews" },
+  { label: "Detonados", href: isHome ? "#detonados" : "/detonados/", match: "/detonados" },
+  { label: "Vídeos", href: isHome ? "#videos" : "/videos/", match: "/videos" },
+  { label: "Sobre", href: isHome ? "#sobre" : "/#sobre", match: "/sobre" },
+];
+---
+
 <nav aria-label="Navegação principal">
-  <a href="#inicio">Início</a>
-  <a href="#jogos">Jogos</a>
-  <a href="#analises">Análises</a>
-  <a href="#videos">Vídeos</a>
-  <a href="#sobre">Sobre</a>
+  {navItems.map((item) => {
+    const isActive =
+      item.match === "/"
+        ? isHome
+        : pathname.startsWith(item.match);
+
+    return (
+      <a href={item.href} class={isActive ? "active" : undefined}>
+        {item.label}
+      </a>
+    );
+  })}
 </nav>

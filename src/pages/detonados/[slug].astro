@@ -23,6 +23,8 @@ const { data } = item;
   publishedAt={data.publishedAt}
   updatedAt={data.updatedAt}
   tags={data.tags}
+  gameName={data.game}
+  sectionLabel="🗺️ Detonado & Guia"
 >
   <p class="review-platforms">
     Jogo: {data.game} • Plataforma: {data.platform} • Dificuldade:{" "}
@@ -30,10 +32,47 @@ const { data } = item;
   </p>
 
   {data.spoilers && (
-    <p class="muted">Aviso: este detonado contém spoilers da história.</p>
+    <p class="spoiler-banner">
+      ⚠️ Aviso: este detonado contém spoilers da história.
+    </p>
   )}
 
-  <div class="review-section">
+  <div class="detonado-content">
     <Content />
   </div>
 </ArticleLayout>
+
+<script>
+  const container = document.querySelector(".detonado-content");
+  if (container) {
+    let chapterCounter = 0;
+
+    Array.from(container.children).forEach((el) => {
+      if (el.tagName === "H2" || el.tagName === "H3") {
+        chapterCounter = 0;
+        return;
+      }
+
+      if (el.tagName === "P") {
+        const firstChild = el.firstElementChild;
+        const text = el.textContent || "";
+
+        // Detecta o padrão "**Nome do item** — Descrição..."
+        if (
+          firstChild &&
+          firstChild.tagName === "STRONG" &&
+          (text.includes(" — ") || text.includes(" - "))
+        ) {
+          chapterCounter += 1;
+          el.classList.add("collectible-item");
+          firstChild.classList.add("collectible-title");
+
+          const badge = document.createElement("span");
+          badge.className = "collectible-num";
+          badge.textContent = `#${String(chapterCounter).padStart(2, "0")}`;
+          el.prepend(badge);
+        }
+      }
+    });
+  }
+</script>

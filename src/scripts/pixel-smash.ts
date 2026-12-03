@@ -39,13 +39,16 @@ export function initPixelSmash(): void {
 
   function moveTarget(): void {
     if (!gameScreen || !targetButton) return;
-    const maxX = Math.max(0, gameScreen.clientWidth - targetButton.offsetWidth);
-    const maxY = Math.max(0, gameScreen.clientHeight - targetButton.offsetHeight);
-    const x = Math.floor(Math.random() * (maxX + 1));
-    const y = Math.floor(Math.random() * (maxY + 1));
-    targetButton.style.position = "relative";
-    targetButton.style.left = `${x}px`;
-    targetButton.style.top = `${y}px`;
+
+    const padding = 6;
+    const maxX = Math.max(0, gameScreen.clientWidth - targetButton.offsetWidth - padding * 2);
+    const maxY = Math.max(0, gameScreen.clientHeight - targetButton.offsetHeight - padding * 2);
+
+    const randomX = padding + Math.floor(Math.random() * (maxX + 1));
+    const randomY = padding + Math.floor(Math.random() * (maxY + 1));
+
+    targetButton.style.left = `${randomX}px`;
+    targetButton.style.top = `${randomY}px`;
   }
 
   function resetTargetPosition(): void {

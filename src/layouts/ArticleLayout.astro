@@ -11,6 +11,7 @@ interface Props {
   tags?: string[];
   rating?: number;
   gameName?: string;
+  sectionLabel?: string;
 }
 
 const {
@@ -22,7 +23,8 @@ const {
   updatedAt,
   tags = [],
   rating,
-  gameName = title
+  gameName = title,
+  sectionLabel = "★ Análise editorial"
 } = Astro.props;
 
 const schema = JSON.stringify({
@@ -53,10 +55,54 @@ const formattedUpdated = updatedAt
 
 <BaseLayout title={`${title} — NerdGeral`} description={description}>
   <script type="application/ld+json" set:html={schema} />
+  <script>
+    document.querySelectorAll("blockquote a[href*='youtube.com/watch']").forEach((link) => {
+      const url = new URL((link as HTMLAnchorElement).href);
+      const videoId = url.searchParams.get("v");
+      const blockquote = link.closest("blockquote");
+      if (!videoId || !blockquote) return;
+
+      const title = link.textContent || "Assistir vídeo no YouTube";
+
+      const litePlayer = document.createElement("button");
+      litePlayer.type = "button";
+      litePlayer.className = "yt-lite";
+      litePlayer.setAttribute("aria-label", `Reproduzir: ${title}`);
+      litePlayer.innerHTML = `
+        <img
+          src="https://i.ytimg.com/vi/${videoId}/hqdefault.jpg"
+          alt="${title}"
+          loading="lazy"
+        />
+        <span class="yt-lite__play" aria-hidden="true">▶ PLAY</span>
+        <span class="yt-lite__title">${title}</span>
+      `;
+
+      litePlayer.addEventListener(
+        "click",
+        () => {
+          const iframe = document.createElement("iframe");
+          iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1`;
+          iframe.title = title;
+          iframe.allow =
+            "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+          iframe.allowFullscreen = true;
+
+          const wrapper = document.createElement("div");
+          wrapper.className = "video-embed";
+          wrapper.appendChild(iframe);
+          litePlayer.replaceWith(wrapper);
+        },
+        { once: true }
+      );
+
+      blockquote.replaceWith(litePlayer);
+    });
+  </script>
   <main id="conteudo-principal" class="columns">
     <div class="main-column">
       <article class="panel">
-        <h2 class="panel-title">★ Análise editorial</h2>
+        <h2 class="panel-title">{sectionLabel}</h2>
         <div class="panel-content">
           <h1>{title}</h1>
           {subtitle && <p class="muted">{subtitle}</p>}
@@ -79,8 +125,24 @@ const formattedUpdated = updatedAt
         <h2 class="panel-title">Navegação</h2>
         <div class="panel-content">
           <a class="feature-link" href="/reviews/">
-            <strong>Todas as reviews</strong>
-            <span>Voltar para a lista de análises</span>
+            <strong>Reviews</strong>
+            <span>Notas e opiniões sobre videogames</span>
+          </a>
+          <a class="feature-link" href="/detonados/">
+            <strong>Detonados</strong>
+            <span>Guias passo a passo, dicas e segredos</span>
+          </a>
+          <a class="feature-link" href="/analises/">
+            <strong>Análises</strong>
+            <span>Artigos especiais e história dos games</span>
+          </a>
+          <a class="feature-link" href="/videos/">
+            <strong>Vídeos</strong>
+            <span>Gameplay e conteúdo do canal NerdGeral</span>
+          </a>
+          <a class="feature-link" href="/sobre/">
+            <strong>Sobre</strong>
+            <span>Conheça o projeto NerdGeral</span>
           </a>
           <a class="feature-link" href="/">
             <strong>Página inicial</strong>

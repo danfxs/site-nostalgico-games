@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
+import ReviewScoreBox from "../../components/ReviewScoreBox.astro";
 
 export async function getStaticPaths() {
   const reviews = await getCollection("reviews", ({ data }) => !data.draft);
@@ -26,9 +27,12 @@ const { data } = review;
   rating={data.rating}
   gameName={data.developer ? data.title : data.title}  
 >
-  <p class="review-rating">
-    NOTA: {data.rating.toLocaleString("pt-BR")} / 10
-  </p>
+  <ReviewScoreBox
+    rating={data.rating}
+    scores={data.scores}
+    positives={data.positives}
+    negatives={data.negatives}
+  />
 
   <p class="review-platforms">
     Plataformas: {data.platforms.join(", ")}
@@ -37,6 +41,15 @@ const { data } = review;
   </p>
 
   <div class="review-section">
+    {data.cover && (
+      <figure class="review-cover">
+        <img
+          src={typeof data.cover === "string" ? data.cover : data.cover.src}
+          alt={data.coverAlt}
+        />
+        {data.coverAlt && <figcaption>{data.coverAlt}</figcaption>}
+      </figure>
+    )}
     <Content />
   </div>
 

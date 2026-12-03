@@ -8,6 +8,18 @@ const latestReviews = (
 )
   .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
   .slice(0, 5);
+
+const latestDetonados = (
+  await getCollection("detonados", ({ data }) => !data.draft)
+)
+  .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
+  .slice(0, 5);
+
+const latestAnalises = (
+  await getCollection("analises", ({ data }) => !data.draft)
+)
+  .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
+  .slice(0, 5);
 ---
 
 <BaseLayout>
@@ -30,18 +42,18 @@ const latestReviews = (
             <span>8-BIT <span class="logo-accent">POWER!</span></span>
           </div>
           <p class="muted">
-            Reviews, curiosidades, jogos e muita nostalgia em um só lugar.
+            Reviews, detonados, curiosidades, jogos e muita nostalgia em um só lugar.
           </p>
         </div>
       </section>
 
       <PixelSmash />
 
-      <section id="analises" class="panel">
-        <h2 class="panel-title">★ Últimas análises</h2>
+      <section id="reviews" class="panel">
+        <h2 class="panel-title">★ Últimas reviews</h2>
         <div class="panel-content">
           {latestReviews.length === 0 ? (
-            <p class="muted">Ainda não há análises publicadas. Volte em breve!</p>
+            <p class="muted">Ainda não há reviews publicadas. Volte em breve!</p>
           ) : (
             latestReviews.map((review) => (
               <article class="content-card">
@@ -64,6 +76,67 @@ const latestReviews = (
               </article>
             ))
           )}
+          <p style="margin-top: 12px;">
+            <a class="button" href="/reviews/">Ver todas as reviews &raquo;</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="detonados" class="panel">
+        <h2 class="panel-title">🗺️ Detonados e Guias</h2>
+        <div class="panel-content">
+          {latestDetonados.length === 0 ? (
+            <p class="muted">Ainda não há detonados publicados. Volte em breve!</p>
+          ) : (
+            latestDetonados.map((detonado) => (
+              <article class="content-card">
+                <h3 class="content-card-title">
+                  <a href={`/detonados/${detonado.id.replace(/\/index$/, "")}/`}>
+                    {detonado.data.title}
+                  </a>
+                </h3>
+                <p class="content-meta">
+                  Jogo: {detonado.data.game} ({detonado.data.platform}) • Dificuldade:{" "}
+                  {detonado.data.difficulty}
+                </p>
+                <p class="content-summary">{detonado.data.description}</p>
+                <p class="content-tags">{detonado.data.tags.join(" · ")}</p>
+              </article>
+            ))
+          )}
+          <p style="margin-top: 12px;">
+            <a class="button" href="/detonados/">Ver todos os detonados &raquo;</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="analises" class="panel">
+        <h2 class="panel-title">📜 Análises & Especiais</h2>
+        <div class="panel-content">
+          {latestAnalises.length === 0 ? (
+            <p class="muted">Ainda não há análises especiais publicadas. Volte em breve!</p>
+          ) : (
+            latestAnalises.map((analise) => (
+              <article class="content-card">
+                <h3 class="content-card-title">
+                  <a href={`/analises/${analise.id.replace(/\/index$/, "")}/`}>
+                    {analise.data.title}
+                  </a>
+                </h3>
+                <p class="content-meta">
+                  Por {analise.data.author} •{" "}
+                  {analise.data.publishedAt.toLocaleDateString("pt-BR", {
+                    timeZone: "UTC"
+                  })}
+                </p>
+                <p class="content-summary">{analise.data.description}</p>
+                <p class="content-tags">{analise.data.tags.join(" · ")}</p>
+              </article>
+            ))
+          )}
+          <p style="margin-top: 12px;">
+            <a class="button" href="/analises/">Ver todas as análises &raquo;</a>
+          </p>
         </div>
       </section>
 
@@ -84,9 +157,17 @@ const latestReviews = (
       <section class="panel">
         <h2 class="panel-title">Menu do jogador</h2>
         <div class="panel-content">
-          <a class="feature-link" href="#analises">
+          <a class="feature-link" href="/reviews/">
             <strong>Reviews</strong>
-            <span>Análises e opiniões sobre videogames</span>
+            <span>Notas e opiniões sobre videogames</span>
+          </a>
+          <a class="feature-link" href="/detonados/">
+            <strong>Detonados</strong>
+            <span>Guias passo a passo, dicas e segredos</span>
+          </a>
+          <a class="feature-link" href="/analises/">
+            <strong>Análises</strong>
+            <span>Artigos especiais e história dos games</span>
           </a>
           <a class="feature-link" href="#jogos">
             <strong>Arcade</strong>

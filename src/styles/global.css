@@ -663,6 +663,157 @@ footer p {
   }
 }
 
+/* =========================================
+   CAIXA DE NOTAS RETRÔ (ESTILO REVISTA/PORTAL)
+   ========================================= */
+.retro-scorebox {
+  margin-top: 20px;
+  border: 1px solid #3c4266;
+  background: #121426;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 12px;
+}
+
+.retro-scorebox__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  background: linear-gradient(90deg, #1d2342 0%, #2a325c 100%);
+  border-bottom: 1px solid #3c4266;
+  color: #38e8ff;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.retro-scorebox__verdict {
+  background: #ffd83b;
+  color: #101020;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.retro-scorebox__body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px;
+  align-items: center;
+}
+
+.retro-scorebox__criteria {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.criterion-row {
+  display: grid;
+  grid-template-columns: 95px 1fr 34px;
+  align-items: center;
+  gap: 8px;
+}
+
+.criterion-label {
+  color: #d8ddf0;
+  font-weight: bold;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.criterion-bar {
+  height: 12px;
+  background: #090a14;
+  border: 1px inset #3c4266;
+  padding: 1px;
+}
+
+.criterion-bar__fill {
+  height: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #38e8ff 0px,
+    #38e8ff 6px,
+    #1b9aaa 6px,
+    #1b9aaa 8px
+  );
+}
+
+.criterion-value {
+  text-align: right;
+  color: #ffd83b;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.retro-scorebox__total {
+  flex: 0 0 120px;
+  margin: 0 auto;
+  padding: 10px 8px;
+  border: 2px outset #4c5585;
+  background: #181c36;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.total-label {
+  font-size: 10px;
+  color: #9aa3c7;
+  font-weight: bold;
+}
+
+.total-number {
+  font-family: "Press Start 2P", monospace;
+  font-size: 20px;
+  color: #ffd83b;
+  text-shadow: 2px 2px 0 #ff2a85;
+  line-height: 1.2;
+}
+
+.total-max {
+  font-size: 10px;
+  color: #38e8ff;
+}
+
+.retro-scorebox__proscons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  border-top: 1px solid #3c4266;
+  background: #0e101f;
+}
+
+.pros-col,
+.cons-col {
+  padding: 10px 12px;
+}
+
+.pros-col {
+  border-right: 1px solid #262b47;
+}
+
+.pros-col h4 {
+  margin: 0 0 6px 0;
+  font-size: 11px;
+  color: #5cff7a;
+}
+
+.cons-col h4 {
+  margin: 0 0 6px 0;
+  font-size: 11px;
+  color: #ff5c8a;
+}
+
+.retro-scorebox__proscons ul {
+  margin: 0;
+  padding-left: 16px;
+  color: #cfd5eb;
+  line-height: 1.45;
+}
+
 @media (max-width: 680px) {
   body {
     padding: 8px 5px;
@@ -746,6 +897,233 @@ footer p {
   .score-value {
     font-size: 20px;
   }
+}
+
+/* =========================================
+   CAPA DA REVIEW (REVIEW COVER)
+   ========================================= */
+.review-cover {
+  margin: 0 0 18px 0;
+  padding: 6px;
+  border: 1px solid #3c4266;
+  background: #0e101f;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.review-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #262b47;
+}
+
+.review-cover figcaption {
+  margin-top: 6px;
+  padding: 4px 6px;
+  background: #14172b;
+  border-top: 1px solid #262b47;
+  color: #9aa3c7;
+  font-size: 11px;
+  font-style: italic;
+  text-align: center;
+}
+
+.game-screen {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.target {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   PLAYER LEVE DO YOUTUBE (LITE EMBED)
+   ========================================= */
+.yt-lite,
+.video-embed {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 14px 0;
+  padding: 0;
+  border: 1px solid #3c4266;
+  background: #090a14;
+  overflow: hidden;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.yt-lite img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+  transition: opacity 0.15s ease;
+}
+
+.yt-lite:hover img {
+  opacity: 1;
+}
+
+.yt-lite__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 8px 14px;
+  background: #ffd83b;
+  color: #101020;
+  border: 2px outset #fff099;
+  font-family: "Press Start 2P", monospace;
+  font-size: 12px;
+  font-weight: bold;
+  box-shadow: 3px 3px 0 #101020;
+}
+
+.yt-lite:hover .yt-lite__play {
+  background: #38e8ff;
+  border-color: #a6f5ff;
+}
+
+.yt-lite__title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 6px 10px;
+  background: rgba(16, 16, 32, 0.9);
+  border-top: 1px solid #3c4266;
+  color: #e6ebff;
+  font-family: Verdana, Tahoma, sans-serif;
+  font-size: 11px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.video-embed iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* =========================================
+   DETONADOS & COLECIONÁVEIS (LEGIBILIDADE)
+   ========================================= */
+.spoiler-banner {
+  margin: 0 0 16px;
+  padding: 8px 12px;
+  background: #2a1426;
+  border: 1px solid var(--pink);
+  color: var(--yellow);
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.detonado-content {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.detonado-content p {
+  margin: 0 0 14px;
+}
+
+.detonado-content h2 {
+  margin: 28px 0 12px;
+  padding: 8px 12px;
+  background: linear-gradient(90deg, #2b2b52, #1b1b32);
+  border-left: 4px solid var(--pink);
+  border-bottom: 1px solid var(--border);
+  color: var(--yellow);
+  font-family: "Courier New", monospace;
+  font-size: 19px;
+}
+
+.detonado-content h3 {
+  margin: 22px 0 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px dashed var(--cyan);
+  color: var(--cyan);
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+}
+
+.detonado-content ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+
+.detonado-content li {
+  margin-bottom: 8px;
+}
+
+.detonado-content hr {
+  margin: 24px 0;
+  border: 0;
+  border-top: 1px dashed var(--border);
+}
+
+/* Cartão individual de cada colecionável */
+.detonado-content p.collectible-item {
+  margin: 0 0 12px;
+  padding: 11px 14px;
+  background: #121222;
+  border: 1px solid #2e2e4d;
+  border-left: 4px solid var(--cyan);
+  color: #e4e4f7;
+  line-height: 1.65;
+}
+
+.collectible-num {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 6px;
+  background: var(--cyan);
+  color: #101020;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+.collectible-title {
+  color: var(--yellow);
+  font-size: 15px;
+}
+
+/* Tabelas de conquistas e vídeos */
+.detonado-content table {
+  width: 100%;
+  margin: 14px 0 18px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.detonado-content th,
+.detonado-content td {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.detonado-content th {
+  background: #24243e;
+  color: var(--cyan);
+  font-family: "Courier New", monospace;
 }
 
 @media (prefers-reduced-motion: reduce) {
