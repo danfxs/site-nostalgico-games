@@ -21,6 +21,15 @@ const {
   tags = []
 } = Astro.props;
 
+const schema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "headline": title,
+  "datePublished": publishedAt.toISOString(),
+  "author": { "@type": "Person", "name": author },
+  "itemReviewed": { "@type": "VideoGame", "name": title },
+});
+
 const formattedDate = publishedAt.toLocaleDateString("pt-BR", {
   timeZone: "UTC"
 });
@@ -31,6 +40,7 @@ const formattedUpdated = updatedAt
 ---
 
 <BaseLayout title={`${title} — NerdGeral`} description={description}>
+  <script type="application/ld+json" set:html={schema} />
   <main id="conteudo-principal" class="columns">
     <div class="main-column">
       <article class="panel">
