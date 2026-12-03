@@ -9,6 +9,8 @@ interface Props {
   publishedAt: Date;
   updatedAt?: Date;
   tags?: string[];
+  rating?: number;
+  gameName?: string;
 }
 
 const {
@@ -18,7 +20,9 @@ const {
   author,
   publishedAt,
   updatedAt,
-  tags = []
+  tags = [],
+  rating,
+  gameName = title
 } = Astro.props;
 
 const schema = JSON.stringify({
