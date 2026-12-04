@@ -1,10 +1,10 @@
 ---
-title: "Super Mario World — Detonado dos 96 Exits (100%)"
+title: "Super Mario World — Detonado (100%)"
 subtitle: "Guia completo para passar das fases, desbloquear as secretas e fechar o jogo com ★96"
 description: "Detonado completo de Super Mario World (SNES): como passar de cada mundo, desbloquear as saídas secretas, as Switch Palaces, a Star Road e chegar aos 96 exits."
 publishedAt: 2026-12-03
 author: "NerdGeral"
-cover: "/assets/imagens/super-mario-world-detonado.jpg"
+cover: "./super-mario-world.png"
 coverAlt: "Mapa do Dinosaur Land em Super Mario World no Super Nintendo"
 game: "Super Mario World"
 platform: "Super Nintendo"
@@ -30,7 +30,7 @@ tags:
   - "Plataforma"
   - "Super Nintendo"
 featured: false
-draft: true
+draft: false
 ---
 
 ## Aviso de spoiler
@@ -288,7 +288,3 @@ Com todos os exits completos, o mapa exibe a **estrela dourada de 96** ao lado d
 | [Playlist — All Exits (⭐96) Walkthrough](https://www.youtube.com/playlist?list=PLnImbEgFfZdEmqZmwfQBqaWB2-K99PPRO) | Um vídeo por mundo, para quem prefere seguir mundo a mundo |
 | [How To Get ALL SWITCHES](https://www.youtube.com/watch?v=DBux7n9_GWw) | As 4 Switch Palaces em vídeo curto |
 | [Thonky — List of All Exits](https://www.thonky.com/super-mario-world/list-of-exits) | Checklist das 96 saídas em texto (fonte da lista de mundos deste detonado) |
-
-## Sobre imagens
-
-Este guia usa **links para vídeo** em vez de copiar imagens do jogo (Nintendo). Se quiser adicionar **screenshots próprios** ao longo do texto, coloque as imagens em `public/assets/imagens/` e insira `![Descrição](/assets/imagens/smw-donut-secret.jpg)` no ponto certo — o formato em pasta permite imagens co-localizadas.

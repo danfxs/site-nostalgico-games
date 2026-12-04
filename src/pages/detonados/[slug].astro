@@ -38,6 +38,15 @@ const { data } = item;
   )}
 
   <div class="detonado-content">
+    {data.cover && (
+      <figure class="review-cover">
+        <img
+          src={typeof data.cover === "string" ? data.cover : data.cover.src}
+          alt={data.coverAlt}
+        />
+        {data.coverAlt && <figcaption>{data.coverAlt}</figcaption>}
+      </figure>
+    )}
     <Content />
   </div>
 </ArticleLayout>
