@@ -1,0 +1,116 @@
+---
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  url: string;
+  title: string;
+  type?: "video" | "short" | "playlist";
+  cover?: string | ImageMetadata;
+}
+
+const { url, title, type = "video", cover } = Astro.props;
+
+function parseYouTubeTime(tParam: string | null): number {
+  if (!tParam) return 0;
+  if (/^\d+$/.test(tParam)) return parseInt(tParam, 10);
+
+  let seconds = 0;
+  const hours = tParam.match(/(\d+)h/);
+  const minutes = tParam.match(/(\d+)m/);
+  const secs = tParam.match(/(\d+)s/);
+
+  if (hours) seconds += parseInt(hours[1], 10) * 3600;
+  if (minutes) seconds += parseInt(minutes[1], 10) * 60;
+  if (secs) seconds += parseInt(secs[1], 10);
+
+  return seconds;
+}
+
+let videoId: string | null = null;
+let listId: string | null = null;
+let startSeconds = 0;
+
+try {
+  const parsed = new URL(url);
+  listId = parsed.searchParams.get("list");
+  startSeconds = parseYouTubeTime(
+    parsed.searchParams.get("t") || parsed.searchParams.get("start")
+  );
+
+  if (parsed.searchParams.get("v")) {
+    videoId = parsed.searchParams.get("v");
+  } else if (parsed.hostname === "youtu.be") {
+    videoId = parsed.pathname.slice(1).split("/")[0] || null;
+  } else if (parsed.pathname.startsWith("/shorts/")) {
+    videoId = parsed.pathname.replace("/shorts/", "").split("/")[0] || null;
+  }
+} catch {
+  // Mantém valores nulos caso a URL seja inválida
+}
+
+const params = new URLSearchParams({ autoplay: "1" });
+if (listId) params.set("list", listId);
+if (startSeconds > 0) params.set("start", String(startSeconds));
+
+const embedSrc = videoId
+  ? `https://www.youtube-nocookie.com/embed/${videoId}?${params.toString()}`
+  : listId
+    ? `https://www.youtube-nocookie.com/embed/videoseries?${params.toString()}`
+    : "";
+
+const thumbSrc = cover
+  ? typeof cover === "string"
+    ? cover
+    : cover.src
+  : videoId
+    ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+    : "";
+
+const badgeLabel =
+  type === "short" ? "SHORT" : type === "playlist" ? "PLAYLIST" : null;
+---
+
+{embedSrc && (
+  <button
+    type="button"
+    class:list={["yt-lite", { "yt-lite--short": type === "short" }]}
+    data-embed-src={embedSrc}
+    data-title={title}
+    data-short={type === "short" ? "true" : undefined}
+    aria-label={`Reproduzir: ${title}`}
+  >
+    {thumbSrc && <img src={thumbSrc} alt={title} loading="lazy" />}
+    {badgeLabel && <span class="yt-lite__badge">{badgeLabel}</span>}
+    <span class="yt-lite__play" aria-hidden="true">▶ PLAY</span>
+    <span class="yt-lite__title">{title}</span>
+  </button>
+)}
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>(".yt-lite[data-embed-src]").forEach((btn) => {
+    btn.addEventListener(
+      "click",
+      () => {
+        const src = btn.dataset.embedSrc;
+        const title = btn.dataset.title || "Vídeo do YouTube";
+        const isShort = btn.dataset.short === "true";
+        if (!src) return;
+
+        const iframe = document.createElement("iframe");
+        iframe.src = src;
+        iframe.title = title;
+        iframe.allow =
+          "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+        iframe.allowFullscreen = true;
+
+        const wrapper = document.createElement("div");
+        wrapper.className = isShort
+          ? "video-embed video-embed--short"
+          : "video-embed";
+        wrapper.appendChild(iframe);
+        btn.replaceWith(wrapper);
+      },
+      { once: true }
+    );
+  });
+</script>
