@@ -30,6 +30,7 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
     <meta property="og:type" content="website" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
     <title>{title}</title>
   </head>
