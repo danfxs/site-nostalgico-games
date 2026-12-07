@@ -1,13 +1,13 @@
 ---
-title: ""
-subtitle: "FUI PAGAR O ALUGUEL DE 900 CONTO E ACHEI O HULK DA SHOPEE NO CELEIRO! 💪🤣 | GTA 6"
+title: "FUI PAGAR O ALUGUEL DE 900 CONTO E ACHEI O HULK DA SHOPEE NO CELEIRO! 💪🤣"
+subtitle: "Capítulo 2 da campanha de Grand Theft Auto VI em PT-BR"
 description: "O Capítulo 2 do GTA 6 começou com a Lucia tendo que virar nos trinta para pagar as contas e cuidar do Jason!"
 publishedAt: 2026-12-07
 author: "NerdGeral"
-cover: "./capa.jpg"
+cover: "./capa-gta-6-hulk.jpg"
 coverAlt: "Hulk da Shopee destruindo geral"
 type: "video"
-youtubeUrl: "https://www.youtube.com/watch?v=P0IIrDE_wos&list=PLGfE6pry_t_E"
+youtubeUrl: "https://www.youtube.com/watch?v=pXQU6xbDpjQ"
 coverVideo: "./capa.jpg"
 tags:
   - "Gameplay"
