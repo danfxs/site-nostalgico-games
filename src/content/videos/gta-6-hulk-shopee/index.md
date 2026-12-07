@@ -8,7 +8,7 @@ cover: "./capa-gta-6-hulk.jpg"
 coverAlt: "Hulk da Shopee destruindo geral"
 type: "video"
 youtubeUrl: "https://www.youtube.com/watch?v=pXQU6xbDpjQ"
-coverVideo: "./capa.jpg"
+coverVideo: "./capa-gta-6-hulk.jpg"
 tags:
   - "Gameplay"
   - "YouTube"
