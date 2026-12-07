@@ -20,6 +20,18 @@ const latestAnalises = (
 )
   .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
   .slice(0, 5);
+
+const latestVideos = (
+  await getCollection("videos", ({ data }) => !data.draft)
+)
+  .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
+  .slice(0, 4);
+
+const typeLabels = {
+  video: "Vídeo",
+  short: "Short",
+  playlist: "Playlist"
+};
 ---
 
 <BaseLayout>
@@ -143,12 +155,38 @@ const latestAnalises = (
       <section id="videos" class="panel">
         <h2 class="panel-title">▸ Vídeos do NerdGeral</h2>
         <div class="panel-content">
-          <div class="video-placeholder">
-            <div class="video-symbol" aria-hidden="true">▶</div>
-            <p>
-              Em breve: vídeos, gameplay e conteúdo do canal NerdGeral.
-            </p>
-          </div>
+          {latestVideos.length === 0 ? (
+            <div class="video-placeholder">
+              <div class="video-symbol" aria-hidden="true">▶</div>
+              <p>
+                Em breve: vídeos, gameplay e conteúdo do canal NerdGeral.
+              </p>
+            </div>
+          ) : (
+            latestVideos.map((video) => (
+              <article class="content-card">
+                <span class="badge" style="margin-bottom: 8px;">
+                  {typeLabels[video.data.type]}
+                </span>
+                <h3 class="content-card-title">
+                  <a href={`/videos/${video.id.replace(/\/index$/, "")}/`}>
+                    {video.data.title}
+                  </a>
+                </h3>
+                <p class="content-meta">
+                  Por {video.data.author} •{" "}
+                  {video.data.publishedAt.toLocaleDateString("pt-BR", {
+                    timeZone: "UTC"
+                  })}
+                </p>
+                <p class="content-summary">{video.data.description}</p>
+                <p class="content-tags">{video.data.tags.join(" · ")}</p>
+              </article>
+            ))
+          )}
+          <p style="margin-top: 12px;">
+            <a class="button" href="/videos/">Ver todos os vídeos &raquo;</a>
+          </p>
         </div>
       </section>
     </div>
@@ -173,7 +211,7 @@ const latestAnalises = (
             <strong>Arcade</strong>
             <span>Minijogos para jogar no navegador</span>
           </a>
-          <a class="feature-link" href="#videos">
+          <a class="feature-link" href="/videos/">
             <strong>Vídeos</strong>
             <span>Conteúdo do canal NerdGeral</span>
           </a>
