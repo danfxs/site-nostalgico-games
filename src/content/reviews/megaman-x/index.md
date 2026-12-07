@@ -5,10 +5,13 @@ description: "Análise do clássico da Capcom que modernizou Mega Man com dash, 
 publishedAt: 2026-12-03
 author: "NerdGeral"
 cover: "./megaman-x.png"
-coverAlt: "Capa do jogo Mega Man X do Super Nintendo"
+coverAlt: "O Mega Man X jogando o seu jogo no Super Nintendo em um quarto dos anos 90"
 platforms:
   - "Super Nintendo"
   - "PC"
+  - Switch
+  - Xbox
+  - Playstation
 genres:
   - "Ação"
   - "Plataforma"
@@ -25,11 +28,11 @@ scores:
   replay: 8.5
 positives:
   - "Dash e wall jump: física que modernizou o gênero"
-  - "Fases com segredos que premiavam exploração (armaduras e upgrades)"
-  - "Trilha sonora e vilões marcantes (Sigma, Zero e a narrativa)"
+  - "Fases com segredos que premiavam exploração"
+  - "Trilha sonora e vilões marcantes"
 negatives:
   - "Dificuldade inicial alta para quem vinha do Mega Man clássico"
-  - "Algumas fases (a do Storm Eagle no navio) pediam paciência"
+  - "Algumas fases pediam paciência"
 tags:
   - "Clássicos"
   - "Super Nintendo"
@@ -40,9 +43,13 @@ draft: true
 
 ## Não é Mega Man — é Mega Man X
 
-[ASSUNTO: A proposta da Capcom: um Mega Man para quem cresceu — cenário futurista, herói mais maduro, narrativa com Zero e a rebelião dos Reploids. Sugestão de bom humor: "o Mega Man fez a barba, colocou uma armadura nova e aprendeu a dar dash".]
+É hora de dar adeus aquele Mega man pequeno e corcunda que víamos lá no nintendinho e ir para um Mega man mais crescido e tratando de responsabilidades maiores, agora chamado de *X*, uma evolução do Mega man. A narrativa ganha uma boa parte do jogo trazendo o jogador direto para a pele, ou placas de metal, do Mega man. Nesse jogo o cenário é mais futurista, avançando em torno de 100 anos em relação aos outros 6 jogos anteriores da série (Mega man 1-6). Agora o jogo está no século 22, quando o Dr. T. Light e o Dr. Wily já bateram as botas mas um arqueólogo chamado de Dr. Cain (alguma relação com Caim da bíblia?), encontrando o projeto X selado em uma cápsula e então ele pega o projeto e começa a criar seus próprios robôs. Nessa cápsula, Dr. Cain encontra uma mensagem do Dr. Light dizendo que o X agora consegue pensar, sentir e tomar suas próprias decisões mas isso pode apresentar um risco e pede para não abrir a cápsula até que se possa confirmar que não trará prejuízos a humanidade. O arqueólogo Dr. Cain cria os Reploids, réplicas de androids baseados no projeto do X. Mas que arqueólogo inteligente para ter esse conhecimento em robótica para criar esses androides, hein? Pois bem, ele não toma cuidado com a segurança do sistema e então vários deles são tomados por um vírus que fazem eles se revoltarem contra a humanidade. E agora, liderados por Sigma, um Maverick fodão, eles começam um ataque por todas as cidades do mundo.
 
-Agora é hora de dar adeus aquele Mega man pequeno e corcunda que víamos lá no nintendinho e ir para um Mega man mais crescido e tratando de responsabilidades maiores. A narrativa ganha uma boa parte do jogo trazendo o jogador direto para a pele, ou placas de metal, do Mega man. No meio da ação, o jogo te prende para observar diálogos curtos e objetivos para entender a história e não esperar muito pela ação.
+![Dr. Cain descobrindo a cápsula de X em uma escavação](./megaman-capsula.jpg)
+
+Então nesse ponto que o Mega man entra, se teletransportando para a "fase tutorial" para destruir esse reploids infectados, chamados de Mavericks. No meio da ação, o jogo te prende para observar diálogos curtos e objetivos para entender a história. As cutscenes são rápidas para não te deixar com sono e ir direto para a ação. Depois de 6 jogos do nintendinho derrotando outros robôs com vários poderes diferentes, agora ele se encontra em uma trama maior com vilões mais poderosos que, desde o início, você já quer derrotá-los mas seu personagem ainda está muito fraco para enfrentá-los.
+
+![Visão que o Mega man tem no início do jogo](./megaman-visaoprimeira.jpg)
 
 ## Dash, parede e a física nova
 
