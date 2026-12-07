@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
-import LiteYouTube from "../../components/LiteYouTube.astro";
+import LiteYouTube from "../../components/LiteYoutube.astro";
 
 export async function getStaticPaths() {
   const items = await getCollection("videos", ({ data }) => !data.draft);
