@@ -62,10 +62,9 @@ const videos = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/videos" }),
   schema: ({ image }) =>
     createEditorialSchema(image).extend({
-      videoPlatform: z.enum(["youtube", "vimeo", "twitch", "outro"]),
-      videoId: z.string(),
-      thumbnail: z.union([z.string().startsWith("/"), image()]),
-      duration: z.string(),
+      type: z.enum(["video", "short", "playlist"]),
+      youtubeUrl: z.string(),
+      coverVideo: z.union([z.string().startsWith("/"), image()]),
     }),
 });
 
