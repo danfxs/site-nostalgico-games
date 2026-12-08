@@ -4,7 +4,7 @@ subtitle: "Expectativas, hype, realismo e o peso de suceder o maior fenômeno da
 description: "Especial completo sobre Grand Theft Auto 6: o retorno a Leonida, a dupla Lucia e Jason, o salto técnico e o que realmente importa para quem joga."
 publishedAt: 2026-12-08
 author: "NerdGeral"
-cover: "./capa-gta6.jpg"
+cover: "./capa-gta6.jpeg"
 coverAlt: "Arte conceitual retrô inspirada em Vice City e Grand Theft Auto 6"
 tags:
   - "GTA 6"

@@ -4,7 +4,7 @@ subtitle: "Como eram os arcades dos anos 90/2000 e o que sobrou deles hoje"
 description: "Uma viagem nostálgica comparando os fliperamas clássicos de bairro e shopping com os espaços modernos de jogos."
 publishedAt: 2026-12-08
 author: "NerdGeral"
-cover: "./capa-fliperama.jpg"
+cover: "./capa-fliperama.jpeg"
 coverAlt: "Máquinas de fliperama iluminadas por neon em um salão retrô"
 tags:
   - "Fliperama"
