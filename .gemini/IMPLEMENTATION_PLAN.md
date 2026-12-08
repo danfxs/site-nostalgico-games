@@ -291,16 +291,16 @@ Preparar o portal para indexacao, compartilhamento e manutencao continua.
 
 ## Tarefas
 
-- [ ] Configurar sitemap.
-- [ ] Gerar RSS com conteudos publicados.
-- [ ] Criar `robots.txt`.
-- [ ] Adicionar canonical e Open Graph por pagina.
-- [ ] Adicionar breadcrumbs nas paginas editoriais.
-- [ ] Criar pagina 404 tematica.
-- [ ] Criar politica de privacidade, contato e sobre.
-- [ ] Adicionar verificacao de formatacao e tipos.
-- [ ] Configurar GitHub Actions para instalar, verificar e compilar.
-- [ ] Documentar build do Cloudflare Pages: `npm run build` e `dist`.
+- [x] Configurar sitemap.
+- [x] Gerar RSS com conteudos publicados.
+- [x] Criar `robots.txt`.
+- [x] Adicionar canonical e Open Graph por pagina.
+- [x] Adicionar breadcrumbs nas paginas editoriais.
+- [x] Criar pagina 404 tematica.
+- [x] Criar politica de privacidade, contato e sobre.
+- [x] Adicionar verificacao de formatacao e tipos.
+- [x] Configurar GitHub Actions para instalar, verificar e compilar.
+- [x] Documentar build do Cloudflare Pages: `npm run build` e `dist`.
 
 ## Criterios de aceite
 
@@ -360,21 +360,21 @@ Esta fase nao faz parte da migracao inicial e exige tarefa separada.
 
 ## 8.2 Contador publico
 
-- [ ] Definir se conta acessos ou sessoes, sem chamar de visitante unico indevidamente.
-- [ ] Criar D1 e migration SQL.
-- [ ] Criar API em Cloudflare Functions.
-- [ ] Implementar rate limiting e tratamento de falhas.
-- [ ] Exibir contador sem bloquear a pagina.
+- [x] Definir se conta acessos ou sessoes, sem chamar de visitante unico indevidamente.
+- [x] Criar D1 e migration SQL.
+- [x] Criar API em Cloudflare Functions.
+- [x] Implementar rate limiting e tratamento de falhas.
+- [x] Exibir contador sem bloquear a pagina.
 
 ## 8.3 Livro de visitas
 
-- [ ] Criar tabela D1 com status `pending`, `approved` e `rejected`.
-- [ ] Criar formulario com apelido, mensagem e jogo favorito opcional.
-- [ ] Integrar Cloudflare Turnstile.
-- [ ] Validar tamanho, URL e campos no servidor.
+- [x] Criar tabela D1 com status `pending`, `approved` e `rejected`.
+- [x] Criar formulario com apelido, mensagem e jogo favorito opcional.
+- [x] Integrar Cloudflare Turnstile.
+- [x] Validar tamanho, URL e campos no servidor.
 - [ ] Aplicar rate limiting.
-- [ ] Publicar somente mensagens aprovadas.
-- [ ] Criar fluxo administrativo protegido ou moderacao por ferramenta segura.
+- [x] Publicar somente mensagens aprovadas.
+- [x] Criar fluxo administrativo protegido ou moderacao por ferramenta segura.
 - [ ] Atualizar politica de privacidade.
 
 ## 8.4 Placar global
@@ -564,3 +564,35 @@ Registrar aqui decisoes que exigem aprovacao humana:
   - Testes manuais em navegador (3 rodadas, recarregamento de recorde, viewport 360 px e compartilhamento).
 - Decisoes tomadas:
   - Placar global nao implementado, conforme escopo da Fase 5.
+
+### 2026-12-08 - Fase 6
+
+- Status: concluida
+- Branch/commit: `main` (alteracoes locais pendentes de commit)
+- Arquivos principais:
+  - `public/robots.txt`
+  - `src/pages/sitemap.xml.ts`
+  - `src/pages/rss.xml.ts`
+  - `src/layouts/BaseLayout.astro`
+  - `src/layouts/ArticleLayout.astro`
+  - `src/pages/404.astro`, `src/pages/sobre.astro`, `src/pages/contato.astro`, `src/pages/privacidade.astro`
+  - `package.json`, `.github/workflows/ci.yml`, `README.md`
+- Comandos executados:
+  - `npm run build` (executado antes dos ajustes finais de breadcrumbs/README)
+- Evidencias:
+  - Sitemap, RSS, `robots.txt`, canonical, Open Graph, Twitter Cards, breadcrumbs, 404, paginas institucionais e CI configurados.
+- Pendencias:
+  - Validar preview da branch no Cloudflare Pages na Fase 7.
+- Decisoes tomadas:
+  - Sitemap e RSS gerados nativamente via endpoints Astro sem adicionar dependencias extras.
+
+### 2026-12-08 - Fase 8.2 e 8.3 (Codigo e docs)
+
+- Status: parcial (codigo e migrations prontos; pendente configuracao do D1/Turnstile no painel Cloudflare)
+- Arquivos principais:
+  - `migrations/0001_create_visitas.sql`, `functions/api/visitas.ts`, `src/components/VisitCounter.astro`
+  - `migrations/0002_create_guestbook.sql`, `functions/api/livro-de-visitas.ts`, `src/components/GuestbookSection.astro`, `src/pages/livro-de-visitas.astro`
+  - `docs/contador-visitas-cloudflare.md`, `docs/livro-de-visitas-cloudflare.md`
+- Pendencias:
+  - Criar banco D1, executar migrations e configurar bindings/variaveis no Cloudflare Pages conforme `docs/`.
+  - Atualizar `src/pages/privacidade.astro` mencionando Turnstile e livro de visitas quando ativado.

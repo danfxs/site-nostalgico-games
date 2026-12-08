@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import SocialLinksPanel from "../components/SocialLinksPanel.astro";
+import VisitCounter from "../components/VisitCounter.astro";
 
 interface Props {
   title: string;
@@ -122,6 +124,9 @@ const formattedUpdated = updatedAt
       <article class="panel">
         <h2 class="panel-title">{sectionLabel}</h2>
         <div class="panel-content">
+          <nav class="breadcrumbs" aria-label="Breadcrumb" style="font-size: 13px; margin-bottom: 8px; color: var(--muted);">
+            <a href="/">Início</a> / <span>{title}</span>
+          </nav>
           <h1>{title}</h1>
           {subtitle && <p class="muted">{subtitle}</p>}
           <p class="content-meta">
@@ -168,6 +173,10 @@ const formattedUpdated = updatedAt
           </a>
         </div>
       </section>
+
+      <VisitCounter />
+
+      <SocialLinksPanel />
     </aside>
   </main>
 </BaseLayout>

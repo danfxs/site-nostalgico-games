@@ -1,0 +1,28 @@
+<section class="panel">
+  <h2 class="panel-title">Contador de visitas</h2>
+  <div class="panel-content">
+    <div class="record-display">
+      <span>Acessos ao portal</span>
+      <strong id="visit-count">---</strong>
+      <span>visitas</span>
+    </div>
+  </div>
+</section>
+
+<script>
+  (async () => {
+    const el = document.getElementById("visit-count");
+    if (!el) return;
+
+    try {
+      const res = await fetch("/api/visitas", { method: "POST" });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (typeof data?.total === "number") {
+        el.textContent = data.total.toLocaleString("pt-BR");
+      }
+    } catch {
+      // Falha silenciosa para não afetar a navegação.
+    }
+  })();
+</script>

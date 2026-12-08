@@ -1,0 +1,209 @@
+---
+interface Props {
+  limit?: number;
+  paginated?: boolean;
+}
+
+const { limit = 3, paginated = false } = Astro.props;
+const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY ?? "";
+---
+
+<section id="livro-de-visitas" class="panel" data-limit={limit} data-paginated={String(paginated)}>
+  <h2 class="panel-title">📖 Livro de visitas</h2>
+  <div class="panel-content">
+    <div id="guestbook-list">
+      <p class="muted">Carregando mensagens...</p>
+    </div>
+
+    {paginated && (
+      <div id="guestbook-pagination" class="game-controls" style="display: none; margin: 12px 0;">
+        <button id="gb-prev" class="button" type="button">← Anterior</button>
+        <span id="gb-page-info" class="muted" style="align-self: center;"></span>
+        <button id="gb-next" class="button" type="button">Próxima →</button>
+      </div>
+    )}
+
+    {!paginated && (
+      <p style="margin-top: 12px;">
+        <a class="button" href="/livro-de-visitas/">Ver todas as mensagens &raquo;</a>
+      </p>
+    )}
+
+    <hr style="border: 0; border-top: 1px solid var(--border); margin: 16px 0;" />
+
+    <h3>Assinar o livro de visitas</h3>
+    <form id="guestbook-form" class="guestbook-form">
+      <label>
+        <span>Apelido *</span>
+        <input type="text" name="apelido" required minlength="2" maxlength="40" placeholder="Seu apelido" />
+      </label>
+      <label>
+        <span>Jogo favorito (opcional)</span>
+        <input type="text" name="jogoFavorito" maxlength="60" placeholder="Ex: Super Mario World" />
+      </label>
+      <label>
+        <span>Mensagem *</span>
+        <textarea name="mensagem" required minlength="3" maxlength="400" rows="3" placeholder="Deixe seu recado retrô!"></textarea>
+      </label>
+
+      {turnstileSiteKey && (
+        <div class="cf-turnstile" data-sitekey={turnstileSiteKey} data-theme="dark"></div>
+      )}
+
+      <button class="button" type="submit">Enviar mensagem</button>
+      <p id="guestbook-feedback" class="game-message" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+{turnstileSiteKey && (
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+)}
+
+<style>
+  .guestbook-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .guestbook-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 14px;
+  }
+
+  .guestbook-form input,
+  .guestbook-form textarea {
+    padding: 8px;
+    background: var(--panel-dark);
+    color: var(--white);
+    border: 1px solid var(--border);
+    font: inherit;
+  }
+</style>
+
+<script>
+  const section = document.getElementById("livro-de-visitas");
+  const listEl = document.getElementById("guestbook-list");
+  const form = document.getElementById("guestbook-form") as HTMLFormElement | null;
+  const feedback = document.getElementById("guestbook-feedback");
+  const paginationEl = document.getElementById("guestbook-pagination");
+  const prevBtn = document.getElementById("gb-prev") as HTMLButtonElement | null;
+  const nextBtn = document.getElementById("gb-next") as HTMLButtonElement | null;
+  const pageInfo = document.getElementById("gb-page-info");
+
+  const limit = Number(section?.dataset.limit) || 3;
+  const paginated = section?.dataset.paginated === "true";
+  let currentPage = 1;
+
+  interface GuestbookItem {
+    apelido: string;
+    mensagem: string;
+    jogo_favorito?: string | null;
+    created_at: string;
+  }
+
+  async function loadMessages(page = 1) {
+    if (!listEl) return;
+    try {
+      const res = await fetch(`/api/livro-de-visitas?limit=${limit}&page=${page}`);
+      if (!res.ok) throw new Error("HTTP error");
+      const data = await res.json();
+      const items: GuestbookItem[] = Array.isArray(data.items) ? data.items : [];
+
+      listEl.replaceChildren();
+      if (items.length === 0) {
+        const empty = document.createElement("p");
+        empty.className = "muted";
+        empty.textContent = "Nenhuma mensagem aprovada ainda. Seja o primeiro a assinar!";
+        listEl.appendChild(empty);
+      } else {
+        for (const item of items) {
+          const card = document.createElement("article");
+          card.className = "content-card";
+
+          const title = document.createElement("h4");
+          title.className = "content-card-title";
+          title.textContent = item.apelido;
+          card.appendChild(title);
+
+          const meta = document.createElement("p");
+          meta.className = "content-meta";
+          const dateStr = new Date(item.created_at + "Z").toLocaleDateString("pt-BR");
+          meta.textContent = item.jogo_favorito
+            ? `${dateStr} • Jogo favorito: ${item.jogo_favorito}`
+            : dateStr;
+          card.appendChild(meta);
+
+          const msg = document.createElement("p");
+          msg.className = "content-summary";
+          msg.textContent = item.mensagem;
+          card.appendChild(msg);
+
+          listEl.appendChild(card);
+        }
+      }
+
+      if (paginated && paginationEl && prevBtn && nextBtn && pageInfo) {
+        const totalPages = Number(data.totalPages) || 1;
+        paginationEl.style.display = totalPages > 1 ? "flex" : "none";
+        pageInfo.textContent = `Página ${data.page} de ${totalPages}`;
+        prevBtn.disabled = page <= 1;
+        nextBtn.disabled = page >= totalPages;
+      }
+    } catch {
+      const err = document.createElement("p");
+      err.className = "muted";
+      err.textContent = "Livro de visitas disponível após publicação no Cloudflare.";
+      listEl.replaceChildren(err);
+    }
+  }
+
+  prevBtn?.addEventListener("click", () => {
+    if (currentPage > 1) {
+      currentPage -= 1;
+      loadMessages(currentPage);
+    }
+  });
+
+  nextBtn?.addEventListener("click", () => {
+    currentPage += 1;
+    loadMessages(currentPage);
+  });
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!feedback) return;
+
+    const formData = new FormData(form);
+    const payload = {
+      apelido: formData.get("apelido"),
+      jogoFavorito: formData.get("jogoFavorito"),
+      mensagem: formData.get("mensagem"),
+      turnstileToken: formData.get("cf-turnstile-response") ?? ""
+    };
+
+    feedback.textContent = "Enviando...";
+    try {
+      const res = await fetch("/api/livro-de-visitas", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        feedback.textContent = data.error || "Erro ao enviar mensagem.";
+        return;
+      }
+      feedback.textContent =
+        data.message || "Mensagem enviada! Ela será avaliada e aprovada em breve.";
+      form.reset();
+    } catch {
+      feedback.textContent = "Não foi possível enviar sua mensagem agora.";
+    }
+  });
+
+  loadMessages(1);
+</script>

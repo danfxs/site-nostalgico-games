@@ -4,9 +4,9 @@ subtitle: "Guia completo por Ato e Capítulo, com vídeo de cada seção"
 description: "Detonado detalhado com a localização de todos os 140 colecionáveis de Gears of War: E-Day (COG Tags, documentos, recordações), organizado por Ato e Capítulo, com vídeo de referência."
 publishedAt: 2026-12-03
 author: "NerdGeral"
-cover: "/assets/imagens/gears-e-day-collectibles.jpg"
+cover: "./gears-e-day-collectibles.jpeg"
 coverAlt: "Tela de Gears of War: E-Day mostrando a cidade de Kalona no Dia da Emergência"
-game: "Gears of War: E-Day (2026)"
+game: "Gears of War: E-Day"
 platform: "Xbox Series X|S / PC"
 difficulty: "Qualquer — a coleta vale em qualquer dificuldade"
 spoilers: true

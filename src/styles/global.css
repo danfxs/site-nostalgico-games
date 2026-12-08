@@ -1157,6 +1157,15 @@ footer p {
   border: 1px solid #3c4266;
 }
 
+.panel-content img.card-thumb {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 0 auto 10px;
+  border: 2px solid var(--border);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

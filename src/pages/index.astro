@@ -1,7 +1,11 @@
 ---
 import { getCollection } from "astro:content";
+import { Image } from "astro:assets";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PixelSmash from "../components/PixelSmash.astro";
+import SocialLinksPanel from "../components/SocialLinksPanel.astro";
+import VisitCounter from "../components/VisitCounter.astro";
+import GuestbookSection from "../components/GuestbookSection.astro";
 
 const latestReviews = (
   await getCollection("reviews", ({ data }) => !data.draft)
@@ -59,7 +63,35 @@ const typeLabels = {
         </div>
       </section>
 
-      <PixelSmash />
+      <section id="analises" class="panel">
+        <h2 class="panel-title">📜 Análises & Especiais</h2>
+        <div class="panel-content">
+          {latestAnalises.length === 0 ? (
+            <p class="muted">Ainda não há análises especiais publicadas. Volte em breve!</p>
+          ) : (
+            latestAnalises.map((analise) => (
+              <article class="content-card">
+                <h3 class="content-card-title">
+                  <a href={`/analises/${analise.id.replace(/\/index$/, "")}/`}>
+                    {analise.data.title}
+                  </a>
+                </h3>
+                <p class="content-meta">
+                  Por {analise.data.author} •{" "}
+                  {analise.data.publishedAt.toLocaleDateString("pt-BR", {
+                    timeZone: "UTC"
+                  })}
+                </p>
+                <p class="content-summary">{analise.data.description}</p>
+                <p class="content-tags">{analise.data.tags.join(" · ")}</p>
+              </article>
+            ))
+          )}
+          <p style="margin-top: 12px;">
+            <a class="button" href="/analises/">Ver todas as análises &raquo;</a>
+          </p>
+        </div>
+      </section>
 
       <section id="reviews" class="panel">
         <h2 class="panel-title">★ Últimas reviews</h2>
@@ -102,6 +134,24 @@ const typeLabels = {
           ) : (
             latestDetonados.map((detonado) => (
               <article class="content-card">
+                <a href={`/detonados/${detonado.id.replace(/\/index$/, "")}/`}>
+                  {typeof detonado.data.cover === "string" ? (
+                    <img
+                      src={detonado.data.cover}
+                      alt={detonado.data.coverAlt}
+                      class="card-thumb"
+                      loading="lazy"
+                    />
+                  ) : (
+                    <Image
+                      src={detonado.data.cover}
+                      alt={detonado.data.coverAlt}
+                      width={320}
+                      height={180}
+                      class="card-thumb"
+                    />
+                  )}
+                </a>
                 <h3 class="content-card-title">
                   <a href={`/detonados/${detonado.id.replace(/\/index$/, "")}/`}>
                     {detonado.data.title}
@@ -122,36 +172,6 @@ const typeLabels = {
         </div>
       </section>
 
-      <section id="analises" class="panel">
-        <h2 class="panel-title">📜 Análises & Especiais</h2>
-        <div class="panel-content">
-          {latestAnalises.length === 0 ? (
-            <p class="muted">Ainda não há análises especiais publicadas. Volte em breve!</p>
-          ) : (
-            latestAnalises.map((analise) => (
-              <article class="content-card">
-                <h3 class="content-card-title">
-                  <a href={`/analises/${analise.id.replace(/\/index$/, "")}/`}>
-                    {analise.data.title}
-                  </a>
-                </h3>
-                <p class="content-meta">
-                  Por {analise.data.author} •{" "}
-                  {analise.data.publishedAt.toLocaleDateString("pt-BR", {
-                    timeZone: "UTC"
-                  })}
-                </p>
-                <p class="content-summary">{analise.data.description}</p>
-                <p class="content-tags">{analise.data.tags.join(" · ")}</p>
-              </article>
-            ))
-          )}
-          <p style="margin-top: 12px;">
-            <a class="button" href="/analises/">Ver todas as análises &raquo;</a>
-          </p>
-        </div>
-      </section>
-
       <section id="videos" class="panel">
         <h2 class="panel-title">▸ Vídeos do NerdGeral</h2>
         <div class="panel-content">
@@ -165,6 +185,24 @@ const typeLabels = {
           ) : (
             latestVideos.map((video) => (
               <article class="content-card">
+                <a href={`/videos/${video.id.replace(/\/index$/, "")}/`}>
+                  {typeof video.data.cover === "string" ? (
+                    <img
+                      src={video.data.cover}
+                      alt={video.data.coverAlt}
+                      class="card-thumb"
+                      loading="lazy"
+                    />
+                  ) : (
+                    <Image
+                      src={video.data.cover}
+                      alt={video.data.coverAlt}
+                      width={320}
+                      height={180}
+                      class="card-thumb"
+                    />
+                  )}
+                </a>
                 <span class="badge" style="margin-bottom: 8px;">
                   {typeLabels[video.data.type]}
                 </span>
@@ -189,6 +227,10 @@ const typeLabels = {
           </p>
         </div>
       </section>
+
+      <PixelSmash />
+
+      <GuestbookSection limit={3} paginated={false} />
     </div>
 
     <aside class="sidebar">
@@ -218,6 +260,10 @@ const typeLabels = {
         </div>
       </section>
 
+      <VisitCounter />
+
+      <SocialLinksPanel />
+
       <section class="panel">
         <h2 class="panel-title">Hall da fama</h2>
         <div class="panel-content">
@@ -226,9 +272,6 @@ const typeLabels = {
             <strong id="side-record">0</strong>
             <span>pontos</span>
           </div>
-          <p class="muted">
-            O recorde é salvo neste navegador.
-          </p>
         </div>
       </section>
 

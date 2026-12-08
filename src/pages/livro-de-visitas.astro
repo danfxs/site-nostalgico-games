@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import GuestbookSection from "../components/GuestbookSection.astro";
+import VisitCounter from "../components/VisitCounter.astro";
+import SocialLinksPanel from "../components/SocialLinksPanel.astro";
+---
+
+<BaseLayout
+  title="Livro de Visitas — NerdGeral"
+  description="Leia todas as mensagens e assine o livro de visitas do NerdGeral."
+>
+  <main id="conteudo-principal" class="columns">
+    <div class="main-column">
+      <GuestbookSection limit={10} paginated={true} />
+    </div>
+
+    <aside class="sidebar">
+      <section class="panel">
+        <h2 class="panel-title">Voltar</h2>
+        <div class="panel-content">
+          <a class="button" href="/">Voltar para a home</a>
+        </div>
+      </section>
+
+      <VisitCounter />
+
+      <SocialLinksPanel />
+    </aside>
+  </main>
+</BaseLayout>

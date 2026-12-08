@@ -167,3 +167,9 @@ Cada publicação fica em `src/content/<colecao>/<slug>/index.md` com `draft: fa
 - **Vídeos** (`src/content/videos/`): exige `videoPlatform`, `videoId`, `thumbnail`, `duration` e texto editorial próprio.
 
 Modelos em `draft: true` estão disponíveis em cada pasta de coleção.
+
+## Deploy (Cloudflare Pages)
+
+- **Branch de produção:** `main`
+- **Comando de build:** `npm run build`
+- **Diretório de saída:** `dist`

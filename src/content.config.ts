@@ -43,7 +43,10 @@ const reviews = defineCollection({
 
 const analises = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/analises" }),
-  schema: ({ image }) => createEditorialSchema(image),
+  schema: ({ image }) =>
+    createEditorialSchema(image).extend({
+      scores: z.record(z.string(), z.number().min(0).max(10)).optional(),
+    }),
 });
 
 const detonados = defineCollection({

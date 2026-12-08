@@ -1,6 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import SocialLinksPanel from "../../components/SocialLinksPanel.astro";
+import VisitCounter from "../../components/VisitCounter.astro";
 
 const detonados = (
   await getCollection("detonados", ({ data }) => !data.draft)
@@ -46,6 +48,10 @@ const detonados = (
           <a class="button" href="/">Voltar para a home</a>
         </div>
       </section>
+
+      <VisitCounter />
+
+      <SocialLinksPanel />
     </aside>
   </main>
 </BaseLayout>
