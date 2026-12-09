@@ -2,16 +2,16 @@
 title: "Mega Man X"
 subtitle: "O Azul que cresceu — ação e rock em 16 bits"
 description: "Análise do clássico da Capcom que modernizou Mega Man com dash, paredes e um herói mais maduro."
-publishedAt: 2026-12-03
+publishedAt: 2026-12-09
 author: "NerdGeral"
 cover: "./megaman-x.png"
 coverAlt: "O Mega Man X jogando o seu jogo no Super Nintendo em um quarto dos anos 90"
 platforms:
   - "Super Nintendo"
   - "PC"
-  - Switch
-  - Xbox
-  - Playstation
+  - "Switch"
+  - "Xbox"
+  - "Playstation"
 genres:
   - "Ação"
   - "Plataforma"
