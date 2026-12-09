@@ -25,7 +25,8 @@ const { data } = review;
   updatedAt={data.updatedAt}
   tags={data.tags}
   rating={data.rating}
-  gameName={data.developer ? data.title : data.title}  
+  gameName={data.developer ? data.title : data.title}
+  image={data.cover}
 >
   <ReviewScoreBox
     rating={data.rating}
