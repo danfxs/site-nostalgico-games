@@ -101,5 +101,3 @@ Já as músicas são incríveis. São melodias de rock que fazem o jogador ficar
 Por tudo isso, Mega Man X leva fácil 9/10 Tanques de Energia aqui no NerdGeral.
 
 ![Mega Man recebe a nova de 9/10 tanques de energia](./megaman-nota.jpeg)
-
-![Mega Man vendo sua nota muito feliz](./megaman-nota.jpeg)
