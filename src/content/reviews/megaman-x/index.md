@@ -37,6 +37,7 @@ tags:
   - "Clássicos"
   - "Super Nintendo"
   - "Ação"
+  - "Mega man"
 featured: false
 draft: true
 ---
@@ -65,20 +66,36 @@ Nos jogos anteriores da série, o Mega man andava para os lados, pulava e atirav
 
 Nesse jogo, depois da "fase tutorial", a escolha das fases era da preferência do jogador. Se o jogador quisesse começar pela fase da água, só escolher o Maverick do polvo. O jogo já te dava um total de 8 escolhas diferentes para começar. Então não tinha essa de "travar" no início do jogo, pois você teria outras 7 fases para tentar passar com suas habilidades.
 
-Mesmo que não conseguisse passar das fases no começo, ainda teria a chance de explorar os lugares mais secretos para encontrar os upgrades para o Mega man X e ficar mais poderoso, tornando o desafio do jogo um pouco mais fácil. O jogo te dava a oportunidade de encontrar corações para aumentar a vida, tanques de energia para armazenar pontos de vida, upgrades da própria armadura do X além de ter a possibilidade de soltar um hadouken, um golpe do Ryu do Street Fighter, jogo da mesma desenvolvedora. Todos esses upgrades, quando coletado, era um bônus permanente para o X. Aquela sensação de pegar aquele upgrade de armadura e pensar "Ah! Agora eu vou conseguir pegar aquele coração na fase tal com essa atualização na armadura!" ou "Com essa arma desse boss, será que consigo chegar até aquele ponto do mapa" era sensacional e dava a sensação de replay. Coletando esses power-ups, aquele desafio que parecia impossível começa vislumbrar alguma possibilidade de sucesso.
-
 ![Mega man X e suas evoluções e power-ups](./megaman-evolucao.jpg)
+
+Mesmo que não conseguisse passar das fases no começo, ainda teria a chance de explorar os lugares mais secretos para encontrar os upgrades para o Mega man X e ficar mais poderoso, tornando o desafio do jogo um pouco mais fácil. O jogo te dava a oportunidade de encontrar corações para aumentar a vida, tanques de energia para armazenar pontos de vida, upgrades da própria armadura do X além de ter a possibilidade de soltar um hadouken, um golpe do Ryu do Street Fighter, jogo da mesma desenvolvedora. Todos esses upgrades, quando coletado, era um bônus permanente para o X. Aquela sensação de pegar aquele upgrade de armadura e pensar "Ah! Agora eu vou conseguir pegar aquele coração na fase tal com essa atualização na armadura!" ou "Com essa arma desse boss, será que consigo chegar até aquele ponto do mapa" era sensacional e dava a sensação de replay. Coletando esses power-ups, aquele desafio que parecia impossível começa vislumbrar alguma possibilidade de sucesso.
 
 ## A ordem dos chefes (e a pedra-papel-tesoura)
 
-[ASSUNTO: A estratégia clássica — cada chefe tinha fraqueza contra a arma de outro. A ordem que você escolhia mudava a dificuldade. Lembrar da tabela de fraquezas impressa em revista (a era pré-internet de descobrir fraqueza).]
+O jogo ainda tinha uma camada de estratégia com relação as armas dos chefes que o X assimilava. Toda vez que o Mega man derrotava um boss, ele assimilava aquela arma e então, poderia usar livremente, enquanto houvesse energia para usar aquela arma. A grande sacada, que já havia nos outros jogos, é que os chefes das fases tinham certas fraquezas dependendo da arma utilizada. Então toda vez que o jogador conseguia uma nova arma, começamos logo a pensar "Qual desses chefes teria fraqueza contra essa nova arma?". Então começava uma busca para achar aquele boss mais fraco para pode seguir mais facilmente no jogo.
 
+![Mega man aproveitando da fraqueza de um dos chefes](./megaman-fraqueza.jpeg)
 
+Isso dava liberdade ao jogador ter mais facilidade ou mais dificuldade no jogo. Caso queira tentar derrotar todos os chefes com a arma inicial, é possível mas é mais difícil. Se o jogador quisesse mais facilidade, buscaria a tabela de fraquezas que tinham nas revistas de game na época. A escolha fica a par do jogador por baixo dos panos, não é expresso em nenhuma escolha ou menu. Essa é mais uma magia que o jogo do Mega man X levava para o próximo nível.
 
 ## Zero e a narrativa
 
-[ASSUNTO: A introdução de Zero como rival/aliado e o tom mais sombrio — a narrativa dos Reploids, Maverick e Sigma. O impacto emocional da luta contra Vile e a cena do Zero. Sugestão: se você chorou ou se arrepio na primeira vez, aqui é o lugar.]
+Depois de 6 jogos só mostrando o personagem Mega man, agora temos o Zero ajudando o nosso robozinho azul. Não há como não lembrar do final da "fase tutorial" que mostrava o chefão Vile apelando contra o Mega man quando chega a ficar com a vida baixa. E então o jogador fica com aquilo na cabeça "Ainda vou ganhar desse robô safado!". Depois dessa aparição, o Zero só vai aparecer lá perto do final do jogo em uma parte mais crítica para o X.
+
+Somente no final do jogo é que o X vai encontrar seu arqui vilão e a luta é árdua. A luta final, para ver o final, vai exigir muito controle do jogador e muito treino. Sigma apela muito contra o jogador, soltando golpes fortes e difíceis de se desviar. Boa sorte em derrotá-lo.
+
+![Mega man lendo um livro com a história simples de entender do jogo Mega man X](./megaman-historia.jpeg)
+
+A história do jogo basicamente é para apresentar o novo amigo do Mega man chamado Zero, que usa uma espada, e derrotar robôs maus para poder salvar a humanidade. História bem convincente e interessante para a época que se falava muito em robôs, androides e ciborgues.
 
 ## Veredito
 
-[Sua conclusão — nota sugerida entre 9.0 e 9.5. Posição: um dos melhores jogos de ação do SNES, o melhor ponto de entrada na série X e prova de que uma sequência pode reinventar uma franquia.]
+Esse foi meu primeiro jogo do Mega man que eu joguei. Bem depois que fiquei sabendo que existiam vários outros jogos da mesma série mais simples. Mas pela variedade de manobras, golpes e armas que esse jogo tem, acho que ele é bem completo. Cutscenes com conversas objetivas, gráficos e animações bonitas deixam o jogo agradável de jogar. Os chefes são muito bem desenhados e originais, fazendo com que o jogador saiba exatamente de quem se fala em alguma conversa. Foi um salto enorme na franquia do Mega man que vai servir de template para os novos jogos nessa nova linha.
+
+Depois que você consegue zerar, consigo imaginar o replay do jogo somente para se desafiar com alguma restrição que você mesmo criava, como usar somente a arma inicial ou em algum tempo específico.
+
+Já as músicas são incríveis. São melodias de rock que fazem o jogador ficar sussurrando aquela batida. Me vejo ouvindo a OST (Original SoundTrack) de vez em quando enquanto executo as tarefas diárias. Hoje em dia escutamos as músicas mais lembradas nas redes sociais e covers no youtube.
+
+Por estas e outras, dou uma nova de 9 tanques de energia de 10.
+
+![Mega man vendo sua nota muito feliz](./megaman-nota.jpeg)
