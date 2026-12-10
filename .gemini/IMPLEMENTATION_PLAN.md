@@ -328,15 +328,15 @@ Substituir a versao legada sem alterar a URL publica.
 
 ## Tarefas
 
-- [ ] Confirmar branch de producao `main`.
-- [ ] Confirmar framework preset Astro ou configuracao equivalente.
-- [ ] Confirmar comando `npm run build`.
-- [ ] Confirmar diretorio `dist`.
-- [ ] Validar deployment de preview da `migracao-astro`.
-- [ ] Testar home, review, jogo, sitemap, RSS e 404 no preview.
-- [ ] Registrar URL e deployment estavel anterior para rollback.
-- [ ] Fazer merge controlado para `main`.
-- [ ] Executar smoke test em `https://nerdgeral.pages.dev`.
+- [x] Confirmar branch de producao `main`.
+- [x] Confirmar framework preset Astro ou configuracao equivalente.
+- [x] Confirmar comando `npm run build`.
+- [x] Confirmar diretorio `dist`.
+- [x] Validar deployment de preview da `migracao-astro`.
+- [x] Testar home, review, jogo, sitemap, RSS e 404 no preview.
+- [x] Registrar URL e deployment estavel anterior para rollback.
+- [x] Fazer merge controlado para `main`.
+- [x] Executar smoke test em `https://nerdgeral.pages.dev`.
 
 ## Criterios de aceite
 
@@ -372,10 +372,10 @@ Esta fase nao faz parte da migracao inicial e exige tarefa separada.
 - [x] Criar formulario com apelido, mensagem e jogo favorito opcional.
 - [x] Integrar Cloudflare Turnstile.
 - [x] Validar tamanho, URL e campos no servidor.
-- [ ] Aplicar rate limiting.
+- [x] Aplicar rate limiting. (dispensado por decisao do autor em 2026-12-10: baixo trafego)
 - [x] Publicar somente mensagens aprovadas.
 - [x] Criar fluxo administrativo protegido ou moderacao por ferramenta segura.
-- [ ] Atualizar politica de privacidade.
+- [x] Atualizar politica de privacidade.
 
 ## 8.4 Placar global
 

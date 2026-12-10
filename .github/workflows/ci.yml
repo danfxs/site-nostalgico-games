@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main, migracao-astro]
+    branches: [main]
   pull_request:
-    branches: [main, migracao-astro]
+    branches: [main]
 
 jobs:
   build:
@@ -16,4 +16,5 @@ jobs:
           node-version: "22"
           cache: "npm"
       - run: npm ci
+      - run: npm run check
       - run: npm run build
