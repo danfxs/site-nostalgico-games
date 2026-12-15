@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { getCollection } from "astro:content";
+import { getTagGroups } from "../lib/tags";
 
 export const GET: APIRoute = async ({ site }) => {
   const baseUrl = (site?.toString() ?? "https://nerdgeral.pages.dev").replace(/\/$/, "");
@@ -29,7 +30,9 @@ export const GET: APIRoute = async ({ site }) => {
     ...videos.map((i) => `/videos/${i.id.replace(/\/index$/, "")}/`)
   ];
 
-  const urls = [...staticRoutes, ...dynamicRoutes]
+  const tagRoutes = Array.from((await getTagGroups()).keys(), (slug) => `/tags/${slug}/`);
+
+  const urls = [...staticRoutes, ...dynamicRoutes, ...tagRoutes]
     .map((path) => `  <url><loc>${baseUrl}${path}</loc></url>`)
     .join("\n");
 

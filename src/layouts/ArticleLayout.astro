@@ -3,6 +3,7 @@ import type { ImageMetadata } from "astro";
 import BaseLayout from "./BaseLayout.astro";
 import SocialLinksPanel from "../components/SocialLinksPanel.astro";
 import VisitCounter from "../components/VisitCounter.astro";
+import ContentTags from "../components/ContentTags.astro";
 
 interface Props {
   title: string;
@@ -143,9 +144,7 @@ const formattedUpdated = updatedAt
 
           <slot />
 
-          {tags.length > 0 && (
-            <p class="content-tags">{tags.join(" · ")}</p>
-          )}
+          <ContentTags tags={tags} />
         </div>
       </article>
     </div>

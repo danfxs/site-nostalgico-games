@@ -6,6 +6,7 @@ import PixelSmash from "../components/PixelSmash.astro";
 import SocialLinksPanel from "../components/SocialLinksPanel.astro";
 import VisitCounter from "../components/VisitCounter.astro";
 import GuestbookSection from "../components/GuestbookSection.astro";
+import ContentTags from "../components/ContentTags.astro";
 
 const latestReviews = (
   await getCollection("reviews", ({ data }) => !data.draft)
@@ -83,7 +84,7 @@ const typeLabels = {
                   })}
                 </p>
                 <p class="content-summary">{analise.data.description}</p>
-                <p class="content-tags">{analise.data.tags.join(" · ")}</p>
+                <ContentTags tags={analise.data.tags} />
               </article>
             ))
           )}
@@ -116,7 +117,7 @@ const typeLabels = {
                   NOTA: {review.data.rating.toLocaleString("pt-BR")} / 10
                 </p>
                 <p class="content-summary">{review.data.description}</p>
-                <p class="content-tags">{review.data.tags.join(" · ")}</p>
+                <ContentTags tags={review.data.tags} />
               </article>
             ))
           )}
@@ -162,7 +163,7 @@ const typeLabels = {
                   {detonado.data.difficulty}
                 </p>
                 <p class="content-summary">{detonado.data.description}</p>
-                <p class="content-tags">{detonado.data.tags.join(" · ")}</p>
+                <ContentTags tags={detonado.data.tags} />
               </article>
             ))
           )}
@@ -218,7 +219,7 @@ const typeLabels = {
                   })}
                 </p>
                 <p class="content-summary">{video.data.description}</p>
-                <p class="content-tags">{video.data.tags.join(" · ")}</p>
+                <ContentTags tags={video.data.tags} />
               </article>
             ))
           )}
