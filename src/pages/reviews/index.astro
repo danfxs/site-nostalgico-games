@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SocialLinksPanel from "../../components/SocialLinksPanel.astro";
 import VisitCounter from "../../components/VisitCounter.astro";
+import ContentTags from "../../components/ContentTags.astro";
 
 const reviews = (
   await getCollection("reviews", ({ data }) => !data.draft)
@@ -38,7 +39,7 @@ const reviews = (
                   NOTA: {review.data.rating.toLocaleString("pt-BR")} / 10
                 </p>
                 <p class="content-summary">{review.data.description}</p>
-                <p class="content-tags">{review.data.tags.join(" · ")}</p>
+                <ContentTags tags={review.data.tags} />
               </article>
             ))
           )}

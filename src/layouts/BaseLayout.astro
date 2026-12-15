@@ -9,12 +9,14 @@ interface Props {
   title?: string;
   description?: string;
   image?: ImageMetadata | string;
+  logoAsHeading?: boolean;
 }
 
 const {
   title = "NerdGeral — Games, nostalgia e diversão",
   description = "NerdGeral: videogames, análises, jogos clássicos, nostalgia e diversão em uma revista digital retrô.",
-  image
+  image,
+  logoAsHeading = true
 } = Astro.props;
 
 const url = new URL(Astro.url.pathname, Astro.site);
@@ -52,7 +54,7 @@ const ogImage = rawImage ? new URL(rawImage, Astro.site) : undefined;
   <body>
     <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
     <div class="site">
-      <Header />
+      <Header logoAsHeading={logoAsHeading} />
       <Navigation />
       <slot />
       <Footer />

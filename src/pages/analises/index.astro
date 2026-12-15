@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SocialLinksPanel from "../../components/SocialLinksPanel.astro";
 import VisitCounter from "../../components/VisitCounter.astro";
+import ContentTags from "../../components/ContentTags.astro";
 
 const analises = (
   await getCollection("analises", ({ data }) => !data.draft)
@@ -35,7 +36,7 @@ const analises = (
                   })}
                 </p>
                 <p class="content-summary">{item.data.description}</p>
-                <p class="content-tags">{item.data.tags.join(" · ")}</p>
+                <ContentTags tags={item.data.tags} />
               </article>
             ))
           )}

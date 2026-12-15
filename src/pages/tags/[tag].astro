@@ -1,0 +1,54 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SocialLinksPanel from "../../components/SocialLinksPanel.astro";
+import VisitCounter from "../../components/VisitCounter.astro";
+import { getTagGroups } from "../../lib/tags";
+
+export async function getStaticPaths() {
+  const groups = await getTagGroups();
+  return Array.from(groups, ([slug, group]) => ({
+    params: { tag: slug },
+    props: group
+  }));
+}
+
+const { tag, items } = Astro.props;
+---
+
+<BaseLayout
+  title={`${tag} — Tags — NerdGeral`}
+  description={`Publicações sobre ${tag} no NerdGeral, das mais recentes às mais antigas.`}
+  logoAsHeading={false}
+>
+  <main id="conteudo-principal" class="columns">
+    <div class="main-column">
+      <section class="panel">
+        <h1 class="panel-title">Tag: {tag}</h1>
+        <div class="panel-content">
+          {items.map(({ item, section, label }) => (
+            <article class="content-card">
+              <h2 class="content-card-title">
+                <a href={`/${section}/${item.id.replace(/\/index$/, "")}/`}>{item.data.title}</a>
+              </h2>
+              <p class="content-meta">
+                {label} • Por {item.data.author} •{" "}
+                {item.data.publishedAt.toLocaleDateString("pt-BR", { timeZone: "UTC" })}
+              </p>
+              <p class="content-summary">{item.data.description}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+    </div>
+    <aside class="sidebar">
+      <section class="panel">
+        <h2 class="panel-title">Voltar</h2>
+        <div class="panel-content">
+          <a class="button" href="/">Voltar para a home</a>
+        </div>
+      </section>
+      <VisitCounter />
+      <SocialLinksPanel />
+    </aside>
+  </main>
+</BaseLayout>
